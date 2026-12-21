@@ -196,6 +196,8 @@ textarea { min-height: 150px; resize: vertical; }
   .mbase h3 span { display: block; margin: 2px 0 0; }
 }
 
+@media (min-width: 861px) { .mstep h3 { min-height: 2.3em; } .mstep .mkick { min-height: 3.1em; } }
+
 /* Credential chips inside the model */
 .mchip { display: inline-block; align-self: flex-start; margin-top: auto; font-family: var(--mono); font-size: 12px; letter-spacing: .02em; color: var(--blue-dark); background: var(--blue-tint); border-radius: 999px; padding: 4px 11px; }
 .mstep p:last-of-type { margin-bottom: 16px; }
