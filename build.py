@@ -87,12 +87,27 @@ def icon(name, cls=""):
     return '<span class="icon %s" aria-hidden="true"><svg viewBox="0 0 32 32" width="35" height="35">%s</svg></span>' % (cls, body)
 
 
-def page(path, title, desc, body, current=""):
+def page(path, title, desc, body, current="", og=None):
     nav = "".join(
         '<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == current else "", t) for h, t in NAV
     )
     lab_link = '<a href="/lab/">Lab</a>' if SHOW_LAB else ""
     noindex = '<meta name="robots" content="noindex">\n' if path.startswith("/lab/") and not SHOW_LAB else ""
+    og_title = og["title"] if og else title
+    og_desc = og["desc"] if og else desc
+    og_extra = ""
+    if og:
+        og_extra = f"""<meta property="og:site_name" content="{og['site_name']}">
+<meta property="og:image" content="{og['image']}">
+<meta property="og:image:width" content="{og['width']}">
+<meta property="og:image:height" content="{og['height']}">
+<meta property="og:image:alt" content="{og['alt']}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{og_title}">
+<meta name="twitter:description" content="{og_desc}">
+<meta name="twitter:image" content="{og['image']}">
+<meta name="twitter:image:alt" content="{og['alt']}">
+"""
     html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -103,10 +118,10 @@ def page(path, title, desc, body, current=""):
 <meta name="theme-color" content="#ffffff">
 {noindex}<link rel="canonical" href="{SITE}{path}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{title}">
-<meta property="og:description" content="{desc}">
+<meta property="og:title" content="{og_title}">
+<meta property="og:description" content="{og_desc}">
 <meta property="og:url" content="{SITE}{path}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+{og_extra}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -605,9 +620,18 @@ home = f"""<section class="hero"><div class="wrap">
 </div></section>"""
 page(
     "/",
-    "John Molendyk | AI enablement, process and delivery",
-    "AI enablement and governance consultant, founder of Flowhaus.ai. 20+ years delivering process, controls and technology in financial services, healthcare and tech.",
+    "John Molendyk | AI Implementation &amp; Process Improvement",
+    "AI implementation and business process improvement professional with 20+ years of experience in research, workflow design, technology delivery and AI governance.",
     home,
+    og={
+        "title": "John Molendyk | AI Implementation &amp; Process Improvement",
+        "desc": "Connecting research, business process improvement and technology implementation to achieve measurable outcomes.",
+        "site_name": "John Molendyk",
+        "image": SITE + "/assets/og-home.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "John Molendyk: AI Implementation and Process Improvement. Research, Process, Technology, Delivery.",
+    },
 )
 
 # ---------------------------------------------------------------- work
