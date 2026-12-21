@@ -485,6 +485,7 @@ home = f"""<section class="hero"><div class="wrap">
 
 <section class="proof" aria-label="Experience"><div class="wrap">
 <p class="proof-label">Where I&rsquo;ve been</p>
+<p class="proof-intro">My experience spans business process improvement, enterprise technology implementation, product development and applied AI research across financial services, healthcare and technology.</p>
 <ul class="proof-logos">
 <li><img class="client-logo logo-meta" src="/assets/logos/meta.png" alt="Meta"></li>
 <li><img class="client-logo logo-wells-fargo" src="/assets/logos/wells-fargo.png" alt="Wells Fargo"></li>
