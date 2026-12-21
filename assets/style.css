@@ -238,8 +238,7 @@ textarea { min-height: 150px; resize: vertical; }
 /* proof strip */
 .proof { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fafbfc; padding: 28px 0; }
 .proof-label { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #5b6270); margin: 0 0 18px; text-align: center; }
-.proof-label:has(+ .proof-intro) { margin-bottom: 10px; }
-.proof-intro { max-width: 680px; margin: 0 auto 24px; text-align: center; font-size: 16px; color: var(--muted, #5b6270); }
+.proof-intro { max-width: 680px; margin: 24px auto 0; text-align: center; font-size: 16px; color: var(--muted, #5b6270); }
 .proof-logos, .proof-industries { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; list-style: none; margin: 0; padding: 0; }
 .proof-logos { gap: 20px 44px; }
 .proof-logos .client-logo { opacity: .7; transition: opacity .15s, filter .15s; }
