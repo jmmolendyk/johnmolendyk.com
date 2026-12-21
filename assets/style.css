@@ -362,3 +362,13 @@ textarea { min-height: 150px; resize: vertical; }
 .now-close p { margin-bottom: 0; }
 .now-close .actions { margin-top: 24px; }
 @media (max-width: 860px) { .now-grid { grid-template-columns: 1fr; } }
+
+/* About: education and qualifications */
+.qual-grid { margin-top: 28px; }
+.qual-list { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.qual-list li { margin: 0; }
+.qual-list strong { display: block; font-weight: 600; }
+.qual-list span { display: block; font-size: 14px; color: var(--muted); }
+.qual-grid .card p { color: var(--muted); }
+.qual-also { margin: 20px 0 0; font-size: 15px; color: var(--muted); }
+@media (max-width: 860px) { .qual-grid { grid-template-columns: 1fr; } }

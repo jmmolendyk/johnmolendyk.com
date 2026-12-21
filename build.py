@@ -761,18 +761,27 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 </div>
 </div></section>
 
-<section style="padding-top:56px"><div class="wrap"><div class="prose">
-<h2>Credentials</h2>
-<ul>
-<li>AIGP, Artificial Intelligence Governance Professional</li>
-<li>ISO/IEC 42001 Lead Implementer (BSI)</li>
-<li>CIPM, Certified Information Privacy Manager</li>
-<li>Six Sigma Black Belt</li>
-<li>Certified ScrumMaster (CSM) and Certified Scrum Product Owner (CSPO)</li>
-<li>M.S., Human-Computer Interaction &amp; Design, University of California, Irvine</li>
-<li>B.A., Organizational Leadership, Chapman University, Orange, CA</li>
-</ul>
+<section class="band"><div class="wrap">
+<h2>Education &amp; Professional Qualifications</h2>
+<p class="lede">My education and professional qualifications reflect the disciplines that shape my approach to research, process improvement, technology delivery and responsible AI implementation.</p>
+<div class="grid two qual-grid">
+<div class="card">{icon("person")}<h3>Research &amp; Human-Centered Design</h3>
+<ul class="qual-list"><li><strong>Master of Human-Computer Interaction &amp; Design</strong><span>University of California, Irvine</span></li></ul>
+<p>Human-centered research, interaction design, behavioral analysis and evaluation.</p></div>
+<div class="card">{icon("cog")}<h3>Business Process Improvement</h3>
+<ul class="qual-list"><li><strong>Six Sigma Black Belt</strong></li></ul>
+<p>Structured problem-solving, process measurement, analysis and performance improvement.</p></div>
+<div class="card">{icon("layers")}<h3>Product &amp; Technology Delivery</h3>
+<ul class="qual-list"><li><strong>Certified ScrumMaster (CSM)</strong><span>Scrum Alliance certification</span></li><li><strong>Certified Scrum Product Owner (CSPO)</strong><span>Scrum Alliance certification</span></li></ul>
+<p>Product development, prioritization, iterative delivery and cross-functional collaboration.</p></div>
+<div class="card">{icon("shield")}<h3>AI Governance, Risk &amp; Privacy</h3>
+<ul class="qual-list"><li><strong>Artificial Intelligence Governance Professional (AIGP)</strong><span>IAPP certification</span></li><li><strong>Certified Information Privacy Manager (CIPM)</strong><span>IAPP certification</span></li><li><strong>ISO/IEC 42001 Lead Implementer</strong><span>BSI training course certificate</span></li></ul>
+<p>AI governance, privacy management, organizational accountability and AI management systems.</p></div>
+</div>
+<p class="qual-also">Also: B.A., Organizational Leadership, Chapman University, Orange, CA</p>
+</div></section>
 
+<section style="padding-top:56px"><div class="wrap"><div class="prose">
 <h2>Experience</h2>
 <ul>
 <li><strong>Flowhaus.ai</strong>, Principal Consultant, AI Enablement and Governance (2023&ndash;present)</li>
