@@ -330,3 +330,15 @@ textarea { min-height: 150px; resize: vertical; }
 .about-name { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
 .about-title { font-size: 18px; color: var(--muted); margin: 2px 0 0; }
 .about-id .mchips { margin-top: 14px; }
+
+/* About: foundations section */
+.band > .wrap > .lede + .found-grid { margin-top: 28px; }
+.found-card { display: flex; flex-direction: column; gap: 12px; }
+.found-card h3 { margin: 0; font-size: 22px; }
+.found-card p { margin: 0; color: var(--muted); }
+.found-card .mchip { margin-top: auto; padding-top: 4px; padding-bottom: 4px; border-radius: 14px; }
+.found-join { margin-top: 20px; background: #fff; }
+.found-join h3 { font-size: 22px; margin-bottom: .5em; }
+.found-join p { max-width: 820px; }
+.found-join p + p { margin-top: .8em; }
+@media (max-width: 860px) { .found-grid { grid-template-columns: 1fr; } }
