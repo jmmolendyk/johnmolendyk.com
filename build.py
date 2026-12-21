@@ -705,6 +705,23 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <p>Bringing these perspectives together helps me evaluate solutions in the context of human needs, business objectives and system performance.</p></div>
 </div></section>
 
+<section style="padding-bottom:16px"><div class="wrap">
+<div class="prose">
+<h2>Connecting business needs with technology</h2>
+<p>My experience in financial services and healthcare has given me a practical understanding of the relationship between business operations, organizational requirements and technology implementation.</p>
+<p>Beginning in operational management and progressing into technology-focused roles, I&rsquo;ve worked on challenges involving process redesign, enterprise systems, data integration and product delivery. These experiences have reinforced the importance of understanding the environment in which a solution will operate, rather than evaluating technology in isolation.</p>
+</div>
+<div class="grid three impl-grid">
+<div class="card">{icon("flow")}<h3>Business Process &amp; Requirements</h3><p>Understanding existing workflows, identifying improvement opportunities and translating business and operational needs into requirements that inform solution design.</p></div>
+<div class="card">{icon("layers")}<h3>Technology &amp; Systems Integration</h3><p>Evaluating technology capabilities and supporting implementation within environments shaped by existing systems, data dependencies and operational constraints.</p></div>
+<div class="card">{icon("roadmap")}<h3>Delivery &amp; Operational Readiness</h3><p>Connecting requirements, testing, risk management and stakeholder needs to support effective implementation and operational continuity.</p></div>
+</div>
+<div class="prose impl-close">
+<p>These experiences continue to inform my approach to AI implementation. While the technology has evolved, many of the underlying challenges remain: understanding requirements, managing dependencies, preparing organizations for change and establishing whether a solution delivers its intended outcomes.</p>
+<div class="actions"><a class="btn" href="/work/">Explore my professional work</a></div>
+</div>
+</div></section>
+
 <section style="padding-top:56px"><div class="wrap"><div class="prose">
 <h2>Credentials</h2>
 <ul>

@@ -342,3 +342,9 @@ textarea { min-height: 150px; resize: vertical; }
 .found-join p { max-width: 820px; }
 .found-join p + p { margin-top: .8em; }
 @media (max-width: 860px) { .found-grid { grid-template-columns: 1fr; } }
+
+/* About: implementation experience section */
+.impl-grid { margin-top: 28px; }
+.impl-close { margin-top: 32px; }
+.impl-close p { margin-bottom: 0; }
+.impl-close .actions { margin-top: 24px; }
