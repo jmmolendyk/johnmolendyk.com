@@ -769,10 +769,10 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <ul class="qual-list"><li><strong>Master of Human-Computer Interaction &amp; Design</strong><span>University of California, Irvine</span></li></ul>
 <p>Human-centered research, interaction design, behavioral analysis and evaluation.</p></div>
 <div class="card">{icon("cog")}<h3>Business Process Improvement</h3>
-<ul class="qual-list"><li><strong>Six Sigma Black Belt</strong></li></ul>
+<ul class="qual-list"><li><strong>Six Sigma Black Belt</strong><span>Qualtec</span></li></ul>
 <p>Structured problem-solving, process measurement, analysis and performance improvement.</p></div>
 <div class="card">{icon("layers")}<h3>Product &amp; Technology Delivery</h3>
-<ul class="qual-list"><li><strong>Certified ScrumMaster (CSM)</strong><span>Scrum Alliance certification</span></li><li><strong>Certified Scrum Product Owner (CSPO)</strong><span>Scrum Alliance certification</span></li></ul>
+<ul class="qual-list"><li><strong>Certified ScrumMaster (CSM)</strong><span>Scrum Alliance certification</span></li><li><strong>Certified Scrum Product Owner (CSPO)</strong><span>Mountain Goat Software</span></li></ul>
 <p>Product development, prioritization, iterative delivery and cross-functional collaboration.</p></div>
 <div class="card">{icon("shield")}<h3>AI Governance, Risk &amp; Privacy</h3>
 <ul class="qual-list"><li><strong>Artificial Intelligence Governance Professional (AIGP)</strong><span>IAPP certification</span></li><li><strong>Certified Information Privacy Manager (CIPM)</strong><span>IAPP certification</span></li><li><strong>ISO/IEC 42001 Lead Implementer</strong><span>BSI training course certificate</span></li></ul>
