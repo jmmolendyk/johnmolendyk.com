@@ -324,3 +324,9 @@ textarea { min-height: 150px; resize: vertical; }
 .lab-strip-head .lede { margin: 10px 0 0; }
 .card-thumb.fit { background: #f7f8fc; }
 .card-thumb.fit img { object-fit: contain; object-position: center; }
+
+/* About intro identity block */
+.about-id { margin-top: 28px; }
+.about-name { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
+.about-title { font-size: 18px; color: var(--muted); margin: 2px 0 0; }
+.about-id .mchips { margin-top: 14px; }
