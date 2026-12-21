@@ -722,6 +722,26 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 </div>
 </div></section>
 
+<section class="band"><div class="wrap">
+<div class="case-top"><p class="eyebrow">Meta &middot; Applied AI research</p><img class="client-logo logo-meta" src="/assets/logos/meta.png" alt="Meta logo"></div>
+<div class="prose">
+<h2>Understanding how people adopt and interact with AI</h2>
+<p>At Meta, my research focused on voice-enabled experiences, assistant interactions and the factors influencing adoption across emerging computing platforms.</p>
+<p>My work extended beyond evaluating individual interactions. It involved understanding how people incorporate AI capabilities into their workflows, how system behavior influences trust and how the availability and reliability of capabilities affect adoption.</p>
+<p>Working across research, product, design, engineering and data science, I helped connect qualitative findings with quantitative evidence to inform research priorities, product decisions and implementation readiness.</p>
+</div>
+<div class="grid two meta-grid">
+<div class="card">{icon("board")}<h3>Behavioral Measurement &amp; Observability</h3><p>Collaborating with data science to establish greater visibility into user behavior, engagement patterns and interaction sequences, connecting observed behavior with qualitative research findings.</p></div>
+<div class="card">{icon("cog")}<h3>Workflow Effectiveness &amp; Adoption</h3><p>Investigating how the availability, completeness and reliability of voice capabilities influenced people&rsquo;s ability and willingness to complete tasks using AI-enabled interactions.</p></div>
+<div class="card">{icon("shield")}<h3>Trust &amp; Human Control</h3><p>Examining how uncertainty, system responsiveness, privacy and the ability to intervene influenced people&rsquo;s confidence in AI-enabled experiences.</p></div>
+<div class="card">{icon("roadmap")}<h3>Research Strategy &amp; Product Readiness</h3><p>Developing research roadmaps, aligning research priorities with product needs and helping teams establish the evidence necessary to inform product development and release decisions.</p></div>
+</div>
+<div class="prose meta-close">
+<p>This experience continues to inform my approach to AI implementation, particularly the relationship between technical performance, human behavior, operational effectiveness and adoption.</p>
+<div class="actions"><a class="btn" href="/work/ai-voice-privacy-research/">Explore the Meta case study</a></div>
+</div>
+</div></section>
+
 <section style="padding-top:56px"><div class="wrap"><div class="prose">
 <h2>Credentials</h2>
 <ul>
