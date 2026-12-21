@@ -355,3 +355,10 @@ textarea { min-height: 150px; resize: vertical; }
 .meta-close p { margin-bottom: 0; }
 .meta-close .actions { margin-top: 24px; }
 @media (max-width: 860px) { .meta-grid { grid-template-columns: 1fr; } }
+
+/* About: applying experience section */
+.now-grid { margin-top: 28px; }
+.now-close { margin-top: 32px; }
+.now-close p { margin-bottom: 0; }
+.now-close .actions { margin-top: 24px; }
+@media (max-width: 860px) { .now-grid { grid-template-columns: 1fr; } }

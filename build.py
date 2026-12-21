@@ -742,6 +742,25 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 </div>
 </div></section>
 
+<section style="padding-bottom:16px"><div class="wrap">
+<div class="prose">
+<h2>Applying experience to the challenges of AI implementation</h2>
+<p>My current work brings together research, business process improvement and technology implementation to address the practical challenges of adopting and operating AI.</p>
+<p>I&rsquo;m particularly interested in how organizations can design effective AI-enabled workflows, establish evidence of their performance and manage the risks associated with their use.</p>
+<p>This includes developing practical methodologies, building applications and exploring how established implementation disciplines can be adapted to the characteristics of AI systems.</p>
+</div>
+<div class="grid two now-grid">
+<div class="card">{icon("flow")}<h3>AI Implementation &amp; Workflow Design</h3><p>Designing AI-enabled processes that account for business objectives, human needs, system capabilities and operational requirements.</p></div>
+<div class="card">{icon("board")}<h3>Assessment &amp; Evaluation</h3><p>Developing structured approaches to evaluating AI solutions, identifying gaps, establishing acceptance criteria and assessing implementation readiness.</p></div>
+<div class="card">{icon("cog")}<h3>Applied AI &amp; Automation</h3><p>Building applications and integrating AI capabilities to explore practical solutions to business, research and productivity challenges.</p></div>
+<div class="card">{icon("shield")}<h3>Risk Management &amp; AI Governance</h3><p>Integrating risk assessment, accountability, operational controls and continuous evaluation into the design and operation of AI systems.</p></div>
+</div>
+<div class="prose now-close">
+<p>The objective is not simply to implement AI, but to understand where it creates value, establish whether it performs as intended and develop the practices necessary to sustain that value over time.</p>
+<div class="actions"><a class="btn" href="/approach/">Explore my approach</a><a class="btn ghost" href="/lab/">Explore the Lab</a></div>
+</div>
+</div></section>
+
 <section style="padding-top:56px"><div class="wrap"><div class="prose">
 <h2>Credentials</h2>
 <ul>
