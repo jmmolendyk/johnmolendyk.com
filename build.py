@@ -307,6 +307,45 @@ def work_card(c):
 </a>"""
 
 
+HOME_CARD = {
+    "ai-voice-privacy-research": dict(
+        cat="AI Research &amp; Adoption", title="Understanding AI Adoption &amp; Human-AI Interaction",
+        desc="Investigating how system performance, workflow completeness, privacy and trust influence the adoption of AI-enabled voice experiences.",
+        stat="50%+", note="Of high-priority items in a subsequent planning cycle directly informed by research.",
+        tags=["AI Adoption", "Behavioral Observability", "Research"]),
+    "wealth-migration-continuity": dict(
+        cat="Technology Implementation", title="Offline Account Balances",
+        desc="Addressing operational risk and maintaining access to critical account information during complex data migrations.",
+        stat="Zero", note="Financial losses across three data migration weekends.",
+        tags=["Systems Integration", "Risk Management", "Delivery"]),
+    "healthcare-feedback-platform": dict(
+        cat="Process Improvement", title="Digitizing Customer Feedback",
+        desc="Improving the collection and availability of customer feedback through the digitization of an existing business process.",
+        stat="1,000+", note="Provider sites digitized for near real-time feedback.",
+        tags=["Process Improvement", "Research", "Technology Delivery"]),
+    "mortgage-document-governance": dict(
+        cat="Process Transformation", title="Mortgage Document Management",
+        desc="Addressing document management needs through business process redesign and technology implementation.",
+        stat="Under 5 months", note="Delivered against an original 18-month IT estimate.",
+        tags=["Process Design", "Technology Implementation"]),
+}
+
+
+def home_card(c):
+    h = HOME_CARD[c["slug"]]
+    lg, lg_alt = c["logo"]
+    pills = '<div class="tags">' + "".join("<span>%s</span>" % t for t in h["tags"]) + "</div>"
+    return f"""<a class="card work-card home-card" href="/work/{c['slug']}/">
+<div class="card-logo"><img class="logo-{lg}" src="/assets/logos/{lg}.png" alt="{lg_alt} logo"></div>
+<span class="tag">{h['cat']}</span>
+<h3>{h['title']}</h3>
+<p class="muted">{h['desc']}</p>
+<div class="stat">{h['stat']}<small>{h['note']}</small></div>
+{pills}
+<span class="more">Read the case &rarr;</span>
+</a>"""
+
+
 for c in CASES:
     stats = "".join('<div class="stat-box"><b>%s</b><span>%s</span></div>' % s for s in c["stats"])
     def quote(q):
@@ -540,8 +579,9 @@ home = f"""<section class="hero"><div class="wrap">
 
 <section><div class="wrap">
 <p class="eyebrow">Selected work</p>
-<h2>Proof from regulated, high-stakes environments</h2>
-<div class="grid two" style="margin-top:28px">{"".join(work_card(c) for c in HOME_CASES)}</div>
+<h2>Professional experience. Demonstrable impact.</h2>
+<p class="lede">Selected work spanning applied AI research, business process improvement and enterprise technology implementation.</p>
+<div class="grid two" style="margin-top:28px">{"".join(home_card(c) for c in HOME_CASES)}</div>
 <p style="margin-top:24px"><a href="/work/">All case studies &rarr;</a></p>
 </div></section>
 

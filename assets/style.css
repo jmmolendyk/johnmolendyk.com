@@ -311,3 +311,9 @@ textarea { min-height: 150px; resize: vertical; }
 @media (max-width: 980px) { .lab-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .lab-grid { grid-template-columns: 1fr; } }
 .lab-mini h3 { font-size: 17px; }
+
+/* Home selected-work cards */
+.home-card .stat { margin-top: 6px; }
+.home-card .stat small { line-height: 1.45; }
+.home-card .tags { margin-top: auto; padding-top: 6px; }
+.home-card .more { margin-top: 8px; }
