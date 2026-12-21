@@ -526,11 +526,13 @@ home = f"""<section class="hero"><div class="wrap">
 <ul class="mcaps"><li>Risk &amp; impact assessment</li><li>Accountability &amp; oversight</li><li>Operational controls</li><li>Continuous evaluation</li></ul></div>
 </figure>
 <div class="glue">
-<h3>One voice across the whole organization</h3>
-<p>AI adoption stalls in the gaps between teams. I work in those gaps, translating between functions so decisions get made with clarity and transparency.</p>
-<ul class="glue-row"><li>Leadership</li><li>Legal</li><li>Compliance</li><li>IT</li><li>Business units</li></ul>
+<h3>Connecting disciplines to inform better decisions</h3>
+<p>Complex implementation challenges rarely belong to a single team. I work across disciplines to establish a shared understanding of problems, connect evidence with requirements and inform decisions that account for business, technical and human needs.</p>
+<ul class="glue-row glue-four"><li>Leadership</li><li>Product</li><li>Engineering</li><li>Data Science</li></ul>
 <div class="glue-bar" aria-hidden="true"></div>
-<span class="glue-pill">One voice</span>
+<div class="glue-core"><span class="glue-pill">Evidence</span><span class="glue-arrow" aria-hidden="true">&rarr;</span><span class="glue-pill">Requirements</span><span class="glue-arrow" aria-hidden="true">&rarr;</span><span class="glue-pill">Decisions</span></div>
+<div class="glue-bar up" aria-hidden="true"></div>
+<ul class="glue-row glue-four glue-lower"><li>Risk &amp; Compliance</li><li>Operations</li><li>Research</li><li>Design</li></ul>
 <blockquote class="quote glue-quote"><p>\u201cJohn has a great attention to detail and a unique ability to make complex topics easy to understand.\u201d</p><footer>Senior Manager, Project Development (ex-United Health Group), on the healthcare feedback platform</footer></blockquote>
 </div>
 <p style="margin-top:28px">Organization-level engagements, including fractional AI governance, run through <a href="{FLOWHAUS}" target="_blank" rel="noopener">Flowhaus.ai</a>.</p>

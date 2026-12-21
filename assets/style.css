@@ -223,14 +223,21 @@ textarea { min-height: 150px; resize: vertical; }
 .glue-row li::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 26px; margin-left: -1px; background: var(--blue); opacity: .55; }
 .glue-bar { position: relative; margin: 26px 10% 0; border-top: 2px solid rgba(31,70,201,.55); height: 24px; }
 .glue-bar::after { content: ""; position: absolute; left: 50%; top: 0; width: 2px; height: 24px; margin-left: -1px; background: var(--blue); opacity: .55; }
+.glue-four { grid-template-columns: repeat(4, 1fr); }
+.glue-bar.up { margin: 0 10% 26px; border-top: 0; border-bottom: 2px solid rgba(31,70,201,.55); }
+.glue-lower { margin-top: 0; }
+.glue-lower li::after { top: auto; bottom: 100%; }
+.glue-core { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; }
+.glue-arrow { color: var(--blue); font-size: 22px; line-height: 1; }
 .glue-pill { display: inline-block; font-weight: 600; font-size: 17px; color: #4a3000; background: linear-gradient(180deg, #ffd988, #f0a014); border: 2px solid #17355f; border-radius: 999px; padding: 9px 28px; box-shadow: 0 8px 16px -8px rgba(18,48,127,.5), inset 0 1px 0 rgba(255,255,255,.6); }
 @media (max-width: 760px) {
   .glue { padding: 24px 18px 26px; }
   .glue h3 { font-size: 22px; }
   .glue-row { grid-template-columns: repeat(2, 1fr); }
-  .glue-row li:last-child { grid-column: 1 / -1; }
   .glue-row li::after, .glue-bar { display: none; }
-  .glue-pill { margin-top: 22px; }
+  .glue-core { flex-direction: column; margin: 20px 0; }
+  .glue-arrow { transform: rotate(90deg); }
+  .glue-lower { margin-top: 0; }
 }
 
 /* Testimonial quotes */
