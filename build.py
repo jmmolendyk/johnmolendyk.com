@@ -500,15 +500,22 @@ LAB = [
 
 def thumb_html(e):
     if e.get("thumb"):
-        return '<div class="card-thumb"><img src="/assets/lab/%s.jpg" alt="" loading="lazy"></div>' % e["thumb"]
+        return '<div class="card-thumb%s"><img src="/assets/lab/%s.jpg" alt="" loading="lazy"></div>' % (" fit" if e["thumb"] == "thumb-email" else "", e["thumb"])
     return '<div class="card-thumb tile">%s</div>' % icon(e["tile"])
 
 
+LAB_HOME = {
+    "email-automation": ("Applying AI classification and workflow automation to improve the routing and handling of incoming business communications.", ["AI Integration", "Process Automation"]),
+    "insights": ("A research and knowledge management application designed to collect, organize and synthesize information across the evolving AI landscape.", ["Research", "Knowledge Management"]),
+    "ai-register": ("Exploring how organizations can establish visibility, accountability and lifecycle management for AI systems and agents.", ["AI Inventory", "Lifecycle Management"]),
+    "personal-kanban": ("A human-centered productivity application exploring task organization, prioritization and interaction design.", ["Human-Centered Design", "Workflow Design"]),
+}
 lab_mini = "".join(
     f"""<a class="lab-mini" href="/lab/{e['slug']}/">
 {thumb_html(e)}
 <h3>{e['name']}</h3>
-<p class="muted">{e['blurb']}</p>
+<p class="muted">{LAB_HOME[e['slug']][0]}</p>
+<div class="tags">{"".join("<span>%s</span>" % t for t in LAB_HOME[e['slug']][1])}</div>
 </a>"""
     for e in LAB
 )
@@ -587,7 +594,7 @@ home = f"""<section class="hero"><div class="wrap">
 
 <section class="band"><div class="wrap">
 <div class="lab-strip">
-<div class="lab-strip-head"><div><p class="eyebrow">From the Lab</p><h2>Apps I&rsquo;ve built with AI</h2></div><a href="/lab/">Explore the Lab &rarr;</a></div>
+<div class="lab-strip-head"><div><p class="eyebrow">From the Lab</p><h2>Applied AI &amp; Experimentation</h2><p class="lede">A collection of practical projects exploring how AI and technology can improve workflows, support research and address operational challenges.</p></div><a href="/lab/">Explore the Lab &rarr;</a></div>
 <div class="grid four lab-grid">{lab_mini}</div>
 </div>
 </div></section>

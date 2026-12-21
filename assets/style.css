@@ -317,3 +317,10 @@ textarea { min-height: 150px; resize: vertical; }
 .home-card .stat small { line-height: 1.45; }
 .home-card .tags { margin-top: auto; padding-top: 6px; }
 .home-card .more { margin-top: 8px; }
+
+/* Home Lab strip cards */
+.lab-mini { display: flex; flex-direction: column; }
+.lab-mini .tags { margin-top: auto; padding-top: 12px; }
+.lab-strip-head .lede { margin: 10px 0 0; }
+.card-thumb.fit { background: #f7f8fc; }
+.card-thumb.fit img { object-fit: contain; object-position: center; }
