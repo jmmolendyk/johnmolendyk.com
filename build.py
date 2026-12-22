@@ -162,47 +162,69 @@ CASES = [
     {
         "slug": "mortgage-document-governance",
         "logo": ("union-bank", "Union Bank"),
-        "short": "Mortgage document governance",
-        "title": "Bringing controls to mortgage document inventory",
+        "short": "Transforming Mortgage Document Management",
+        "cat": "Process Re-engineering &amp; Information Management",
+        "title": "Transforming Mortgage Document Management",
+        "sub": "Business process re-engineering, information management and integrated operational controls.",
+        "desc": "Redesigning how mortgage documents were identified, validated, maintained and accessed through a controlled information management workflow.",
+        "meta_title": "Workflow Design &amp; Mortgage Document Management | Union Bank Case Study | John Molendyk",
+        "labels": ["Workflow Design", "Business Process Improvement", "Information Management", "Operational Controls"],
         "client": "Union Bank, mortgage banking",
         "years": "2017–2018",
         "role": "Senior Consultant, Document Governance",
-        "tags": [("Governance", ""), ("Process", ""), ("Human-Centered", "d")],
-        "card_stat": "<5 months",
-        "card_stat_note": "delivered against an 18-month IT estimate",
-        "summary": "Alongside a loan origination system (LOS) document compliance API implementation, I led the work to identify a controlled library of mortgage documentation. I implemented an IT-approved no-code solution with role-based access and basic mortgage scenarios to support audit functions. The application supported version control and let Operations view documents within their scope.",
+        "card_stat": "Under 5 months",
+        "card_stat_note": "Delivered against an original 18-month IT estimate.",
         "stats": [
             ("<5 months", "against an 18-month IT estimate"),
-            ("5,000+", "records audited and rationalized"),
+            ("5,000+", "records reviewed"),
             ("100%", "of in-scope documents validated and versioned"),
+            ("~90%", "reduction in the document inventory"),
         ],
         "sections": [
-            ("The situation",
-             "<p>Audit findings highlighted an opportunity to bring more consistency to how mortgage documents were managed. Documents were stored across inboxes, personal drives and shared locations, which made it harder to confirm which version was current for a given state and loan type, and finding the right one often relied on experienced staff.</p>"),
-            ("My role",
+            ("Project Overview",
+             "<p>Mortgage document management involved information distributed across multiple locations, inconsistent document versioning and substantial reliance on individual employee knowledge.</p>"
+             "<p>I led the assessment, design and implementation of a controlled document management solution that established greater visibility, consistency and accountability across the mortgage documentation lifecycle. It ran alongside a loan origination system (LOS) document compliance API implementation.</p>"),
+            ("Business Challenge",
+             "<p>Audit findings highlighted an opportunity to bring more consistency to how mortgage documents were managed. Documents were stored across inboxes, personal drives and shared locations, which made it harder to confirm which version was current for a given state and loan type, and finding the right one often relied on experienced staff.</p>"
+             "<p>The project was framed as improving the complete process through which mortgage documentation was identified, validated, maintained and accessed, not just tidying a repository.</p>"),
+            ("My Role &amp; Responsibilities",
              "<p>I investigated the findings, led the cross-functional work with Operations, Legal and Compliance, and owned research, design and project delivery. I built the solution to enterprise IT standards and handed administration and development capability to internal teams so the bank could own it afterward.</p>"),
-            ("What I did",
-             "<ul><li><strong>Audited the population.</strong> Reviewed 5,000+ records to find the real set of controlled documents, validating each finding with compliance, operations and administration.</li>"
-             "<li><strong>Designed the control model.</strong> Role-based access by job and operational need; metadata for loan type, state applicability and version; a standard versioning schema with archiving so only current documents stay active.</li>"
-             "<li><strong>Built it without code.</strong> Delivered the repository in SharePoint and InfoPath, including filtering by state, loan type and compliance role.</li>"
-             "<li><strong>Modeled mortgage scenarios.</strong> Determined which documents are required for a given state, loan amount and other factors. The model supported internal and third-party audits.</li></ul>"),
-            ("Outcome",
-             "<p>Every in-scope document was validated and versioned, so only current documents entered loan processing. The inventory shrank by roughly 90%, retrieval got faster, and audit conversations got easier because the answer to “which version is authoritative?” was now a lookup instead of a debate. Administration moved to internal teams, which kept the controls alive after the project ended.</p>"),
+            ("Research &amp; Assessment",
+             "<ul><li><strong>Assessed the document population.</strong> Reviewed 5,000+ records to find the real set of controlled documents.</li>"
+             "<li><strong>Identified operational and compliance requirements</strong> and analyzed how documents were used and where they applied, by state, loan type and role.</li>"
+             "<li><strong>Validated findings with the teams involved.</strong> Each finding was confirmed with compliance, operations and administration.</li>"
+             "<li><strong>Looked for duplication and complexity</strong> that could be removed from the inventory.</li></ul>"),
+            ("Solution Design &amp; Implementation",
+             "<ul><li><strong>Information architecture and classification.</strong> Metadata for loan type, state applicability and version.</li>"
+             "<li><strong>Workflow, responsibility and lifecycle design.</strong> A standard versioning schema with archiving, so only current documents stay active.</li>"
+             "<li><strong>Role-based access</strong> by job and operational need, with filtering by state, loan type and compliance role.</li>"
+             "<li><strong>Applicability business rules.</strong> Basic mortgage scenarios determined which documents are required for a given state, loan amount and other factors, which supported internal and third-party audits.</li>"
+             "<li><strong>No-code implementation.</strong> Delivered the repository in SharePoint and InfoPath, an IT-approved approach.</li>"
+             "<li><strong>Usability evaluation and handover.</strong> Ongoing ownership transitioned to internal teams.</li></ul>"
+             '<div class="callout amber"><h3>Where design mattered</h3><p>Stakeholder and site maps, wireframes and usability testing are why people followed the controls. A governance model that is hard to use gets worked around; this one was designed around how Operations and Compliance actually search for documents.</p></div>'),
+            ("Outcomes &amp; Impact",
+             "<p>Every in-scope document was validated and versioned, so only current documents entered loan processing. The inventory shrank by approximately 90%, retrieval got faster, and audit conversations got easier because the answer to “which version is authoritative?” was now a lookup instead of a debate. The solution was delivered in under five months against an original 18-month IT estimate, and administration moved to internal teams, which kept the controls alive after the project ended.</p>"),
+            ("Professional Perspective",
+             "<p>Operational controls are most effective when they are supported by the way people perform their work.</p>"
+             "<p>By integrating document management requirements, access controls and versioning into a usable workflow, the project established a more dependable approach to managing mortgage documentation.</p>"
+             "<p>This experience informs my current perspective on integrating governance and accountability into workflow architecture rather than treating them as separate administrative activities.</p>"),
         ],
-        "design": "Stakeholder and site maps, wireframes and usability testing are why people followed the controls. A governance model that is hard to use gets worked around; this one was designed around how Operations and Compliance actually search for documents.",
     },
     {
         "slug": "wealth-migration-continuity",
         "logo": ("wells-fargo", "Wells Fargo"),
-        "short": "Offline account balances",
-        "title": "Maintaining wealth-management account balances offline through three migration weekends",
+        "short": "Designing for Operational Continuity",
+        "cat": "Workflow Architecture &amp; Implementation",
+        "title": "Designing for Operational Continuity",
+        "sub": "Workflow architecture, systems implementation and operational risk management during a complex banking systems migration.",
+        "desc": "Designing and implementing a transactional continuity solution that maintained access to critical account information during complex banking systems migrations.",
+        "meta_title": "Workflow Architecture &amp; Operational Continuity | Wells Fargo Case Study | John Molendyk",
+        "labels": ["Workflow Architecture", "Systems Integration", "Operational Readiness", "Risk Management"],
         "client": "Wells Fargo / Wachovia, wealth management",
         "years": "2010–2011",
         "role": "Senior Consultant / Product Owner",
-        "tags": [("Delivery", ""), ("Governance", ""), ("Human-Centered", "d")],
         "card_stat": "Zero",
-        "card_stat_note": "financial losses across three data-migration weekends",
-        "summary": "Core transaction systems went offline during a bank conversion, but wealth clients still expected to move large sums. I designed and led the continuity solution that kept balances accurate and fraud controls intact.",
+        "card_stat_note": "Financial losses across three data migration weekends.",
         "stats": [
             ("0", "financial losses"),
             ("3", "migration weekends"),
@@ -210,83 +232,140 @@ CASES = [
             ("9.5", "satisfaction rating from personal bankers"),
         ],
         "sections": [
-            ("The situation",
-             "<p>During the data migration, the systems that manage transactions against account balances were offline and most customers lost access. Wealth-management clients were an exception: they expect to transact at any time, one bad experience could put millions in deposits at risk, and the outage was public, so fraud and IT-security teams were watching for active threats.</p>"),
-            ("My role",
+            ("Project Overview",
+             "<p>A major banking systems migration created a temporary interruption to the systems supporting account transactions. Wealth management operations required an alternative solution that would maintain access to account balance information, support transaction processing and preserve essential operational controls.</p>"
+             "<p>I led the design and implementation of a transactional continuity solution that addressed these requirements across business and technical teams.</p>"),
+            ("Business Challenge",
+             "<p>During the data migration, the systems that manage transactions against account balances were offline and most customers lost access. Wealth-management clients were an exception: they expect to transact at any time, one bad experience could put millions in deposits at risk, and the outage was public, so fraud and IT-security teams were watching for active threats.</p>"
+             "<p>The challenge was to design a temporary operating workflow that could function effectively while essential systems were unavailable.</p>"),
+            ("My Role &amp; Responsibilities",
              "<p>I designed and led implementation of the transactional continuity solution and drove migration readiness, operational controls and execution across Wealth Management, Risk, Fraud, Compliance, IT, Data Administration and Operations, including controlled decommissioning after the conversion succeeded.</p>"),
-            ("What I did",
+            ("Research &amp; Assessment",
              "<ul><li><strong>Set goals up front:</strong> accurate real-time balances to prevent overdrafts, minimal disruption for personal bankers, fraud prevention, and compliance with privacy, security and regulatory standards.</li>"
-             "<li><strong>Discovered the real process.</strong> Interviews and surveys with personal bankers (who represented client needs), a journey map of migration pain points, current-state flows of compliance steps and business rules for wires, withdrawals and deposits, and analysis of past transactions and escalations.</li>"
-             "<li><strong>Led design and development of an internal application</strong> for withdrawals and deposits against live balances, impacted-account lookup, and transaction review with the ability to pause updates.</li></ul>"),
-            ("Outcome",
-             "<p>The three weekends delivered no financial losses and no customer-reported disruption. Accounts were balanced with wire transactions at the end of every weekend, and surveys and interviews after the first weekend found the application worked well, with no findings that required changes. Personal bankers rated the experience 9.5.</p>"),
+             "<li><strong>Interviews and surveys with personal bankers,</strong> who represented client needs, plus a journey map of migration pain points.</li>"
+             "<li><strong>Analysis of existing transaction processes:</strong> current-state flows of compliance steps and business rules for wires, withdrawals and deposits.</li>"
+             "<li><strong>Analysis of past transactions and escalations</strong> to understand operational dependencies and where things had gone wrong before.</li></ul>"),
+            ("Solution Design &amp; Implementation",
+             "<p>I led design and development of an internal application that put a controlled, future-state workflow in place while core systems were offline:</p>"
+             "<ul><li>Withdrawals and deposits against live balances, built on the balance and transaction information bankers needed.</li>"
+             "<li>Impacted-account lookup, and transaction review with the ability to pause updates.</li>"
+             "<li>Business rules and operational controls carried over from the current-state flows, including fraud and compliance steps.</li>"
+             "<li>Coordination across business, technology and risk teams, with migration readiness driven through to each weekend.</li>"
+             "<li>Execution across three migration weekends, followed by controlled decommissioning.</li></ul>"
+             '<div class="callout amber"><h3>Where design mattered</h3><p>The application was designed from current-state flows and tested with the bankers who would use it under weekend pressure. In a high-risk event, a tool that people can use correctly the first time is itself a control.</p></div>'),
+            ("Outcomes &amp; Impact",
+             "<p>The three weekends delivered zero financial losses and no customer-reported disruption. Accounts were balanced with wire transactions at the end of every weekend, and surveys and interviews after the first weekend found the application worked well, with no findings that required changes. Personal bankers rated the experience 9.5.</p>"),
+            ("Professional Perspective",
+             "<p>Operational readiness requires more than confirming that an application performs its intended technical function.</p>"
+             "<p>The surrounding workflow must account for information availability, user responsibilities, operational dependencies, business rules and the consequences of failure.</p>"
+             "<p>This project demonstrates the importance of designing and validating the complete operating environment, a principle that also informs my approach to AI-enabled workflows.</p>"),
         ],
-        "design": "The application was designed from current-state flows and tested with the bankers who would use it under weekend pressure. In a high-risk event, a tool that people can use correctly the first time is itself a control.",
     },
     {
         "slug": "healthcare-feedback-platform",
         "logo": ("alliance-healthcare", "Alliance Healthcare Services"),
-        "short": "Digitizing customer feedback",
-        "title": "Digitizing the customer experience: from mailed paper surveys to a scalable feedback platform",
+        "short": "Transforming Customer Feedback Workflows",
+        "cat": "Digital Transformation &amp; Process Improvement",
+        "title": "Transforming Customer Feedback Workflows",
+        "sub": "Business process re-engineering, digital transformation and scalable technology implementation.",
+        "desc": "Re-engineering a paper-based customer feedback process into a scalable digital platform that improved information availability, operational responsiveness and process efficiency.",
+        "meta_title": "Process Re-engineering &amp; Digital Transformation | Healthcare Case Study | John Molendyk",
+        "labels": ["Process Re-engineering", "Digital Transformation", "Product Delivery", "Systems Integration"],
         "client": "Alliance Healthcare Services",
         "years": "2015–2017",
         "role": "Technical Product Owner / Lead Product Designer",
-        "tags": [("Process", ""), ("Delivery", ""), ("Human-Centered", "d")],
-        "card_stat": "1,000+",
-        "card_stat_note": "provider sites digitized for near real-time feedback",
-        "summary": "Customer feedback depended on a 53-question paper survey mailed after the appointment, and the requests inside it moved through spreadsheets and email. We digitized it: a customer experience platform built on the Qualtrics API and Salesforce data, giving teams near real-time access to feedback.",
+        "card_stat": "64%",
+        "card_stat_note": "Reduction in time required to document and manage customer requests.",
         "stats": [
             ("1,000+", "provider sites with branded digital surveys"),
-            ("64%", "less time to log and manage each request"),
+            ("64%", "less time to document and manage each request"),
             ("100%", "of contact requests routed to operations within 24 hours"),
             ("86%", "of requests answered within 48 hours"),
         ],
         "sections": [
-            ("The situation",
-             "<p>A 53-question paper survey was mailed to participants after their appointment and arrived up to two weeks after service. Research found that over 70% of contact requests went unaddressed, lost to illegibility or timing. Teams tracked requests across email, spreadsheets and phone calls, staff spent up to 18 minutes logging a single request across several systems, and there was no scalable way to manage branding or devices for 1,000+ sites. The inconsistency also created compliance risk.</p>"),
-            ("My role",
+            ("Project Overview",
+             "<p>An existing paper-based customer feedback process created delays in information availability, required substantial manual effort and made it difficult to consistently address customer requests.</p>"
+             "<p>I led the transformation of this process into a digital platform integrating survey technology, customer information and operational workflows.</p>"),
+            ("Business Challenge",
+             "<p>A 53-question paper survey was mailed to participants after their appointment and arrived up to two weeks after service. Research found that over 70% of contact requests went unaddressed, lost to illegibility or timing. Teams tracked requests across email, spreadsheets and phone calls, staff spent up to 18 minutes logging a single request across several systems, and there was no scalable way to manage branding or devices for 1,000+ sites. The inconsistency also created compliance risk.</p>"
+             "<p>The challenge extended beyond digitizing a survey. The broader opportunity was improving how customer information was collected, distributed, acted upon and managed across the organization.</p>"),
+            ("My Role &amp; Responsibilities",
              "<p>As interim Product Owner across 15+ applications, I led the digital transformation, working with engineering, sales and operations through a phased approach.</p>"),
-            ("What I did",
-             "<ul><li><strong>Mapped before building.</strong> Interviews and shadowing across sales, customer experience and regional operations, then a sitemap of the full survey lifecycle that defined roles, data sources and system responsibilities.</li>"
-             "<li><strong>Digitized the survey end to end.</strong> Built the platform with an API integration to Qualtrics and Salesforce data for near real-time access to customer feedback, with hardware and training delivered to client sites and technical administration of the Qualtrics survey platform.</li>"
+            ("Research &amp; Assessment",
+             "<ul><li><strong>Mapped the full feedback lifecycle before building.</strong> A sitemap of the survey lifecycle defined roles, data sources and system responsibilities.</li>"
+             "<li><strong>Listened to different participants.</strong> Interviews and shadowing across sales, customer experience and regional operations.</li>"
+             "<li><strong>Identified sources of manual effort and delay,</strong> from the mailing lag to the time spent logging a single request.</li>"
+             "<li><strong>Understood existing system dependencies</strong> and the requirements for a scalable operating model across 1,000+ sites.</li></ul>"),
+            ("Solution Design &amp; Implementation",
+             "<ul><li><strong>Digitized the survey end to end.</strong> Built the platform with an API integration to Qualtrics and Salesforce data for near real-time access to customer feedback, with hardware and training delivered to client sites and technical administration of the Qualtrics survey platform.</li>"
+             "<li><strong>Re-engineered request management and routing.</strong> Contact requests that minimize free text, routed to operations, with device replacement tickets and history and API-driven enrollment of clients and sites with branding and metadata.</li>"
              "<li><strong>Piloted first.</strong> A desktop pilot for program and operations admins proved the enrollment and request flows before the tablet and phone version for field teams.</li>"
-             "<li><strong>Standardized the workflow.</strong> A platform for customer communications and hardware replacement requests, with device replacement tickets and history, contact requests that minimize free text, and API-driven enrollment of clients and sites with branding and metadata. Multiple teams moved off spreadsheets and email.</li></ul>"),
-            ("Outcome",
-             "<p>Time to document and manage a request dropped 64%, saving 13 minutes each, and every contact request now reached operations within 24 hours of service. Sites got self-service branded surveys, and survey data was shared across CX, operations, sales and compliance.</p>"),
+             "<li><strong>Deployed across provider locations</strong> and moved multiple teams off disconnected spreadsheets and email.</li></ul>"),
+            ("Outcomes &amp; Impact",
+             "<p>Time to document and manage a request dropped 64%, saving 13 minutes each, and every contact request now reached operations within 24 hours of service, with 86% of requests answered within 48 hours. More than 1,000 provider sites got self-service branded surveys, and survey data was shared across CX, operations, sales and compliance.</p>"),
+            ("Professional Perspective",
+             "<p>Digital transformation creates the greatest opportunity for improvement when it addresses the underlying process rather than simply replacing an existing interface or activity.</p>"
+             "<p>This project demonstrates how research, workflow design, systems integration and phased implementation can improve the effectiveness of an operational process.</p>"
+             "<p>The same principle applies to AI transformation: understanding and redesigning the work is often as important as selecting the technology.</p>"),
         ],
         "quotes": {
-            0: ("John\u2019s influence, creativity and resourcefulness regularly made the difference.", "Senior Manager, Project Development (ex-United Health Group)"),
-            3: ("John has a great attention to detail and a unique ability to make complex topics easy to understand.", "Senior Manager, Project Development (ex-United Health Group)"),
+            "Business Challenge": ("John\u2019s influence, creativity and resourcefulness regularly made the difference.", "Senior Manager, Project Development (ex-United Health Group)"),
+            "Outcomes &amp; Impact": ("John has a great attention to detail and a unique ability to make complex topics easy to understand.", "Senior Manager, Project Development (ex-United Health Group)"),
         },
     },
     {
         "slug": "ai-voice-privacy-research",
         "logo": ("meta", "Meta"),
-        "short": "AI voice, privacy and disclosure",
-        "title": "Research behind AI voice features: privacy, disclosure and adoption",
+        "short": "Understanding AI Adoption &amp; Human-AI Interaction",
+        "cat": "AI Research &amp; Adoption",
+        "title": "Understanding AI Adoption &amp; Human-AI Interaction",
+        "sub": "Research informing the design, implementation and adoption of AI-enabled voice experiences.",
+        "desc": "Investigating how system performance, workflow completeness, privacy and human behavior influence the adoption of AI-enabled voice capabilities.",
+        "meta_title": "AI Adoption &amp; Human-AI Interaction | Meta Case Study | John Molendyk",
+        "labels": ["AI Research", "Human-AI Interaction", "Behavioral Observability", "Technology Adoption"],
         "client": "Meta / Reality Labs",
         "years": "2021–2023",
         "role": "Senior UX Researcher, AI / Voice",
-        "tags": [("Governance", ""), ("Human-Centered", "d")],
-        "card_stat": "30%",
-        "card_stat_note": "new voice users estimated (based on internal testing)",
-        "summary": "Adopting voice-driven messaging meant a spectrum of AI features, privacy disclosures and cross-platform applications. I led research that shaped adoption and roadmap decisions across product, privacy, legal and compliance.",
+        "card_stat": "12 of 21",
+        "card_stat_note": "High-priority initiatives informed by research during the second half of 2022.",
         "stats": [
-            ("30%", "new voice users estimated (based on internal testing)"),
-            ("1/3", "of high-priority roadmap driven by novel research findings"),
+            ("12 of 21", "high-priority initiatives informed by research, H2 2022"),
+            ("~30%", "estimated increase in new voice usage (internal testing, not a production measurement)"),
         ],
         "sections": [
-            ("The situation",
-             "<p>Voice messaging in VR for Facebook Messenger depended on speech-to-text and AI features. As part of the foundational research team, we focused on open questions around adoption and retention of voice users. The work improved the overall user experience by focusing on feature implementation and appropriate privacy messaging in disclaimer notices.</p>"),
-            ("My role",
-             "<p>I led the biannual research strategy across voice, speech-to-text, AI, AR/VR and smart communication experiences, partnering with product managers, designers, engineers, data scientists, and the Privacy, Legal and Compliance teams. I also coordinated governance for studies involving AI, voice and sensitive user data.</p>"),
-            ("What I did",
-             "<ul><li><strong>Tested disclosure with real users.</strong> Redesigned speech-to-text disclosures so they preserved regulatory intent while increasing user trust and first-time voice adoption.</li>"
-             "<li><strong>Translated research into decisions.</strong> Connected findings to quarterly KPIs, roadmap priorities and longer-term strategy, and gave stakeholders direction on privacy and legal concerns.</li>"
-             "<li><strong>Paired behavior with qualitative data</strong> to establish behavior-based benchmarks.</li>"
-             "<li><strong>Made the work reusable.</strong> Contributed studies to research libraries; the findings became a reference for voice-based design in AR and wearables.</li></ul>"),
-            ("Outcome",
-             "<p>Research informed 12 of 21 high-priority initiatives for the second half of 2022. A single UI finding the team had not previously identified increased new voice usage by an estimated 30% in internal testing. The disclosure redesign showed that disclaimer language mattered more than originally thought and could be a driver of adoption. The studies became foundational for multiple voice-based design implementations.</p>"),
+            ("Project Overview",
+             "<p>The adoption of voice-enabled communication in virtual reality depended on more than the availability of speech recognition and AI capabilities. It also depended on how effectively those capabilities supported user activities, how people understood the technology and whether they could incorporate it into their existing interactions.</p>"
+             "<p>As a senior researcher, I investigated these relationships and helped inform product direction, feature implementation and adoption strategies.</p>"),
+            ("Business Challenge",
+             "<p>Voice messaging in VR for Facebook Messenger depended on speech-to-text and AI features. As part of the foundational research team, we focused on open questions around adoption and retention of voice users. The work improved the overall user experience by focusing on feature implementation and appropriate privacy messaging in disclaimer notices.</p>"
+             "<p>Understanding adoption required investigating both the capabilities of the technology and how those capabilities supported complete user activities.</p>"),
+            ("My Role &amp; Responsibilities",
+             "<p>As a Senior UX Researcher, I worked across product managers, designers, engineers, data scientists, and the Privacy, Legal and Compliance teams, covering voice, speech-to-text, AI, AR/VR and smart communication experiences. My responsibilities included:</p>"
+             "<ul><li>Developing and prioritizing research roadmaps, with a biannual research strategy.</li>"
+             "<li>Identifying research needs based on product objectives and team readiness.</li>"
+             "<li>Designing and executing research studies.</li>"
+             "<li>Synthesizing and communicating findings.</li>"
+             "<li>Collaborating with data science to strengthen behavioral measurement.</li>"
+             "<li>Translating findings into product and implementation decisions.</li>"
+             "<li>Coordinating governance for studies involving AI, voice and sensitive user data.</li></ul>"),
+            ("Research &amp; Assessment",
+             "<h3>Understanding adoption</h3><p>Investigating why people adopted or discontinued voice-enabled interactions, including the features and capabilities they expected to be available.</p>"
+             "<h3>Behavioral observability</h3><p>Connecting qualitative research with behavioral data to better understand engagement, interaction patterns and the progression of user activities. Pairing the two established behavior-based benchmarks.</p>"
+             "<h3>Workflow completeness</h3><p>Examining how the availability of complementary voice capabilities and changes in interaction modality influenced the effectiveness of user activities.</p>"
+             "<h3>Privacy and trust</h3><p>Investigating how privacy disclosures and communication about system behavior influenced understanding, confidence and adoption. Redesigned speech-to-text disclosures were tested with real users.</p>"),
+            ("Solution Design &amp; Implementation",
+             "<p>My primary contribution was research that informed implementation decisions. Product, design and engineering teams owned feature design and delivery, and the research gave them evidence to work from.</p>"
+             "<ul><li><strong>Feature and disclosure design.</strong> Findings informed redesigned speech-to-text disclosures that preserved regulatory intent while increasing user trust and first-time voice adoption.</li>"
+             "<li><strong>Roadmaps and KPIs.</strong> Findings were connected to quarterly KPIs, roadmap priorities and longer-term strategy, with direction for stakeholders on privacy and legal concerns.</li>"
+             "<li><strong>Subsequent research.</strong> Studies were contributed to research libraries and became a reference for later voice-based design in AR and wearables.</li></ul>"),
+            ("Outcomes &amp; Impact",
+             "<p><strong>Research influence.</strong> Research informed 12 of 21 high-priority initiatives for the second half of 2022. The disclosure work showed that disclaimer language mattered more than originally thought and could be a driver of adoption.</p>"
+             "<p><strong>Internal-testing estimate.</strong> A single UI finding the team had not previously identified was associated with an estimated 30% increase in new voice usage in internal testing. This is an estimate from internal testing, not a measured production outcome.</p>"
+             "<p><strong>Reuse.</strong> The studies became foundational for multiple voice-based design implementations.</p>"),
+            ("Professional Perspective",
+             "<p>AI adoption depends on more than the performance of an individual technical capability.</p>"
+             "<p>People need systems that support the activities they are trying to complete. Understanding how AI capabilities interact with one another, how people move between interaction methods and where friction occurs can provide valuable direction for implementation.</p>"
+             "<p>This experience informs my approach to designing human-AI workflows and evaluating technology within the context of its intended use.</p>"),
         ],
     },
 ]
@@ -302,23 +381,17 @@ def tags_html(tags):
     return '<div class="tags">' + "".join('<span class="%s">%s</span>' % (k, t) for t, k in tags) + "</div>"
 
 
-CARD_CTX = {
-    "ai-voice-privacy-research": "AI and voice features",
-    "wealth-migration-continuity": "Wealth management, fraud, risk and compliance",
-    "healthcare-feedback-platform": "Healthcare services",
-    "mortgage-document-governance": "Mortgage banking",
-}
-
-
 def work_card(c):
     lg, lg_alt = c["logo"]
-    return f"""<a class="card work-card" href="/work/{c['slug']}/">
+    pills = '<div class="tags">' + "".join("<span>%s</span>" % t for t in c["labels"]) + "</div>"
+    return f"""<a class="card work-card home-card" href="/work/{c['slug']}/">
 <div class="card-logo"><img class="logo-{lg}" src="/assets/logos/{lg}.png" alt="{lg_alt} logo"></div>
-{tags_html(c['tags'])}
-<h3>{c['short']}</h3>
+<span class="tag">{c['cat']}</span>
+<h3>{c['title']}</h3>
+<p class="muted">{c['desc']}</p>
 <div class="stat">{c['card_stat']}<small>{c['card_stat_note']}</small></div>
-<p class="muted">{CARD_CTX[c['slug']]}</p>
-<span class="more">Read the case &rarr;</span>
+{pills}
+<span class="more">Read the Case Study &rarr;</span>
 </a>"""
 
 
@@ -368,31 +441,29 @@ for c in CASES:
     qs = c.get("quotes", {})
     secs = ""
     for idx, sec in enumerate(c["sections"]):
-        if idx in qs:
-            secs += quote(qs[idx])
+        if sec[0] in qs:
+            secs += quote(qs[sec[0]])
         secs += "<h2>%s</h2>%s" % sec
     nav_prev = '<a href="/work/%s/">&larr; %s</a>' % (c["prev"]["slug"], c["prev"]["short"]) if c["prev"] else '<a href="/work/">&larr; All work</a>'
     nav_next = '<a href="/work/%s/">%s &rarr;</a>' % (c["next"]["slug"], c["next"]["short"]) if c["next"] else '<a href="/work/">All work &rarr;</a>'
     lg, lg_alt = c["logo"]
     logo = '<img class="client-logo logo-%s" src="/assets/logos/%s.png" alt="%s logo">' % (lg, lg, lg_alt)
-    design_html = ('<div class="callout amber"><h3>Where design mattered</h3><p>%s</p></div>' % c["design"]) if c.get("design") else ""
     body = f"""<section class="case-head"><div class="wrap">
 <div class="case-top"><p class="eyebrow">Case study</p>{logo}</div>
 <h1>{c['title']}</h1>
-<p class="lede">{c['summary']}</p>
-{tags_html(c['tags'])}
+<p class="lede">{c['sub']}</p>
+<div class="tags">{"".join("<span>%s</span>" % t for t in c["labels"])}</div>
 <div class="meta-row"><span><strong>Client</strong> {c['client']}</span><span><strong>When</strong> {c['years']}</span><span><strong>Role</strong> {c['role']}</span></div>
 <div class="stats">{stats}</div>
 </div></section>
 <section style="padding-top:24px"><div class="wrap"><div class="prose">
 {secs}
-{design_html}
 <div class="case-nav">{nav_prev}{nav_next}</div>
 </div></div></section>"""
     page(
         "/work/%s/" % c["slug"],
-        "%s | John Molendyk" % c["title"],
-        c["summary"],
+        c["meta_title"],
+        c["desc"],
         body,
         "/work/",
     )
@@ -680,15 +751,24 @@ page(
 
 # ---------------------------------------------------------------- work
 work = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
-<p class="eyebrow">Work</p>
-<h1>Enablement, process and delivery in practice</h1>
-<p class="lede">Four projects from banking, healthcare and big tech. Each began with a control, compliance or adoption problem and ended in something the organization could run on its own.</p>
+<p class="eyebrow">Selected Work</p>
+<h1 style="text-wrap:balance">Transforming business processes through research, design and technology</h1>
+<p class="lede">Selected projects from across financial services, healthcare and technology demonstrate my approach to understanding complex business challenges, redesigning workflows and implementing effective technology solutions.</p>
+<p class="lede" style="margin-top:14px">These projects reflect the professional disciplines that inform my current work in AI transformation and workflow architecture: research, process improvement, human-centered design, systems implementation and operational risk management.</p>
 </div></section>
 <section style="padding-top:24px"><div class="wrap">
 <div class="grid two">{"".join(work_card(c) for c in CASES)}</div>
-<p class="note" style="margin-top:28px">These are past engagements from my work at the organizations named, not Flowhaus.ai client work.</p>
+<p class="note" style="margin-top:28px">These projects represent work performed during previous employment and consulting engagements at the organizations identified, not client engagements delivered through Flowhaus.ai.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<p class="eyebrow">A Continuing Professional Foundation</p>
+<div class="callout"><h2 style="font-size:24px;text-wrap:balance;margin:0 0 .4em">Established disciplines. Evolving capabilities.</h2>
+<p>These projects reflect a consistent approach to understanding business challenges, investigating how work gets done, designing effective workflows and implementing technology that supports measurable outcomes.</p>
+<p>AI introduces new capabilities and implementation challenges, but the foundations of effective transformation remain relevant.</p>
+<p>My current work builds upon these disciplines through AI workflow architecture, agentic systems, human-AI interaction, operational readiness and integrated governance.</p></div>
+<div class="actions" style="margin-top:32px"><a class="btn" href="/approach/">Explore My Approach</a><a class="btn ghost" href="/lab/">Explore the Lab</a></div>
 </div></section>"""
-page("/work/", "Work | John Molendyk", "Case studies in responsible AI adoption, privacy and document controls, migration delivery and process redesign.", work, "/work/")
+page("/work/", "Selected Work | Workflow Architecture &amp; AI Transformation | John Molendyk", "Professional case studies demonstrating business process improvement, workflow architecture, applied AI research, digital transformation and enterprise technology implementation.", work, "/work/")
 
 # ---------------------------------------------------------------- approach
 approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
