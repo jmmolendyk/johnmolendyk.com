@@ -372,3 +372,8 @@ textarea { min-height: 150px; resize: vertical; }
 .qual-grid .card p { color: var(--muted); }
 .qual-also { margin: 20px 0 0; font-size: 15px; color: var(--muted); }
 @media (max-width: 860px) { .qual-grid { grid-template-columns: 1fr; } }
+
+/* About: experience list */
+.exp-list { margin-top: 32px; }
+.exp-list ul { margin: 0; }
+.about-title { margin-top: 6px; }
