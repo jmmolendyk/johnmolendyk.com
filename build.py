@@ -743,34 +743,28 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 </div></div></section>
 
 <section class="band"><div class="wrap">
-<h2>Education &amp; Professional Qualifications</h2>
+<h2>Professional Experience &amp; Qualifications</h2>
 <div class="grid two qual-grid">
 <div class="card">{icon("person")}<h3>Research &amp; Human-Centered Design</h3>
+<p>My research experience spans qualitative and quantitative methods, behavioral analysis, interaction design and the evaluation of technology. At Meta, this included investigating AI-enabled experiences, adoption and product readiness.</p>
+<p class="qual-lbl">Education</p>
 <ul class="qual-list"><li><strong>Master of Human-Computer Interaction &amp; Design</strong><span>University of California, Irvine</span></li></ul></div>
 <div class="card">{icon("cog")}<h3>Business Process Improvement</h3>
+<p>My background in operational management and quality control developed into broader responsibilities for process analysis, measurement and redesign across financial services and healthcare.</p>
+<p class="qual-lbl">Qualification</p>
 <ul class="qual-list"><li><strong>Six Sigma Black Belt</strong><span>Qualtec</span></li></ul></div>
 <div class="card">{icon("layers")}<h3>Product &amp; Technology Delivery</h3>
+<p>My experience includes business analysis, requirements development, software development, systems integration and enterprise technology implementation. I&rsquo;ve worked across business and technical teams to evaluate solutions, establish priorities and support delivery.</p>
+<p class="qual-lbl">Qualifications</p>
 <ul class="qual-list"><li><strong>Certified ScrumMaster (CSM)</strong><span>Scrum Alliance certification</span></li><li><strong>Certified Scrum Product Owner (CSPO)</strong><span>Mountain Goat Software</span></li></ul></div>
-<div class="card">{icon("shield")}<h3>AI Governance, Risk &amp; Privacy</h3>
+<div class="card">{icon("shield")}<h3>Risk Management, AI Governance &amp; Privacy</h3>
+<p>Risk management has been part of my work in business operations, technology implementation and product evaluation. I&rsquo;ve extended that experience into AI governance, privacy management, AI management systems and the development of operational controls for AI-enabled workflows.</p>
+<p class="qual-lbl">Qualifications</p>
 <ul class="qual-list"><li><strong>Artificial Intelligence Governance Professional (AIGP)</strong><span>IAPP certification</span></li><li><strong>Certified Information Privacy Manager (CIPM)</strong><span>IAPP certification</span></li><li><strong>ISO/IEC 42001 Lead Implementer</strong><span>BSI training course certificate</span></li></ul></div>
 </div>
 <p class="qual-also">Also: B.A., Organizational Leadership, Chapman University, Orange, CA</p>
-</div></section>
-
-<section><div class="wrap">
-<h2>Professional Experience</h2>
-<p class="lede">My professional background spans several disciplines, each offering a different perspective on how organizations operate and introduce change.</p>
-<div class="grid two qual-grid">
-<div class="card">{icon("cog")}<h3>Operations &amp; Process Improvement</h3>
-<p>Operational management, quality control, process analysis, measurement and redesign.</p></div>
-<div class="card">{icon("flow")}<h3>Enterprise Technology Implementation</h3>
-<p>Business analysis, requirements development, software development, systems integration, solution evaluation and implementation.</p></div>
-<div class="card">{icon("roadmap")}<h3>Product Development &amp; Delivery</h3>
-<p>Product planning, prioritization, cross-functional collaboration, testing and operational readiness.</p></div>
-<div class="card">{icon("person")}<h3>Human-Centered Design &amp; Applied AI Research</h3>
-<p>Qualitative and quantitative research, behavioral measurement, interaction design, AI adoption and product evaluation.</p></div>
-</div>
-<div class="prose exp-list">
+<h3 class="emp-h">Employment history</h3>
+<div class="prose exp-list" style="margin-top:12px">
 <ul>
 <li><strong>Flowhaus.ai</strong>, Principal Consultant, AI Enablement and Governance (2023&ndash;present)</li>
 <li><strong>Meta / Reality Labs</strong>, Senior UX Researcher, AI / Voice (2021&ndash;2023)</li>
@@ -786,7 +780,7 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <div class="actions"><a class="btn" href="/work/">Explore my professional portfolio</a></div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section><div class="wrap">
 <h2>Technical Fluency</h2>
 <p class="lede">I work directly with technology to investigate problems, evaluate solutions and build applications. My technical experience spans programming, data analysis, workflow automation and AI-assisted software development.</p>
 <div class="grid two qual-grid">

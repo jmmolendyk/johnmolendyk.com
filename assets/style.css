@@ -415,3 +415,6 @@ textarea { min-height: 150px; resize: vertical; }
   .lc-note { display: block; padding-top: 12px; }
 }
 .disc-art img { mix-blend-mode: multiply; }
+
+.qual-lbl { font-family: var(--mono); font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 16px 0 8px !important; }
+.emp-h { margin: 36px 0 0; }
