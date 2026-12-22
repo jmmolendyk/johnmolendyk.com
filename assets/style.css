@@ -461,3 +461,23 @@ textarea { min-height: 150px; resize: vertical; }
 .insight-list { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .insight-list a { font-weight: 600; display: block; }
 .insight-list span { color: var(--muted); font-size: 15px; }
+
+/* About: positioning update */
+.xp-grid { margin-top: 28px; }
+.card.xp h3 { margin: 0 0 10px; }
+.card.xp p { color: var(--muted); }
+.card.xp .more { margin-top: auto; padding-top: 6px; font-weight: 600; }
+.qcard.primary { border-top: 3px solid var(--blue); }
+.qual-list li.main strong { font-size: 18px; color: var(--blue-dark); }
+.qual-list li.main span { font-size: 15px; }
+.tf-grid { margin-top: 28px; gap: 28px 40px; }
+.tf { border-top: 3px solid var(--amber); padding-top: 12px; }
+.tf h3 { font-size: 18px; margin: 0 0 8px; }
+.tf ul { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 24px; }
+.tf li { margin: 0 0 4px; font-size: 15px; color: var(--muted); break-inside: avoid; padding-left: 14px; position: relative; }
+.tf li::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: var(--blue); }
+@media (max-width: 560px) { .tf ul { columns: 1; } }
+.focus-lbl { margin: 28px 0 12px; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.focus-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 32px; max-width: 820px; }
+.focus-list li { border-left: 3px solid var(--amber); padding: 4px 0 4px 12px; font-weight: 600; }
+@media (max-width: 700px) { .focus-list { grid-template-columns: 1fr; } }

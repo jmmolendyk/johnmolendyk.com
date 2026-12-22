@@ -771,42 +771,46 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 <p>That requires defining what success looks like before implementation and continuing to evaluate performance as the technology, the work and the conditions under which it operates change.</p>
 <div class="actions"><a class="btn" href="/about/">Explore my capabilities</a><a class="btn ghost" href="/lab/">Explore the Lab</a></div>
 </div></div></section>"""
-page("/approach/", "My Approach to AI Implementation & Process Improvement | John Molendyk", "A practical approach to AI implementation informed by research, business process improvement, human-centered design, technology evaluation and integrated governance.", approach, "/approach/")
+page("/approach/", "My Approach to AI Transformation & Workflow Architecture | John Molendyk", "A practical approach to AI transformation and workflow architecture informed by research, business process improvement, human-centered design, technology evaluation and integrated governance.", approach, "/approach/")
 
 # ---------------------------------------------------------------- about
 about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <p class="eyebrow">About me</p>
-<h1>John Molendyk</h1>
-<p class="about-title">AI Implementation &amp; Process Improvement</p>
+<h1 style="text-wrap:balance">Connecting Business, People &amp; Technology</h1>
+<p class="hero-sub">AI Transformation &amp; Workflow Architect</p>
+<div class="prose">
+<p>Throughout my career, I have worked at the intersection of business operations, human behavior and technology. My work has focused on understanding complex problems, improving how organizations operate and translating business and human needs into practical technology solutions.</p>
+<p>My experience spans business process improvement, systems implementation, product delivery and human-centered research across financial services, healthcare and technology.</p>
+<p>Today, I apply these disciplines to AI transformation, workflow architecture and the implementation of systems that make effective use of both human and artificial intelligence.</p>
+</div>
 </div></section>
-<section style="padding-top:24px"><div class="wrap"><div class="prose">
-<p>Throughout my career, I&rsquo;ve been interested in understanding how work is done, why it is done that way and how it can be improved.</p>
-<p>Over more than 20 years, I&rsquo;ve worked in business operations, process improvement, enterprise technology implementation, product development and applied AI research across financial services, healthcare and technology.</p>
-<p>My current work focuses on AI implementation, particularly workflow design, adoption, evaluation and the operational requirements of introducing AI into business processes.</p>
-<div class="actions"><a class="btn" href="/approach/">Explore my approach</a></div>
-</div></div></section>
 
 <section class="band"><div class="wrap">
-<h2>Professional Experience &amp; Qualifications</h2>
-<div class="grid two qual-grid">
-<div class="card">{icon("person")}<h3>Research &amp; Human-Centered Design</h3>
-<p>My research experience spans qualitative and quantitative methods, behavioral analysis, interaction design and the evaluation of technology. At Meta, this included investigating AI-enabled experiences, adoption and product readiness.</p>
-<p class="qual-lbl">Education</p>
-<ul class="qual-list"><li><strong>Master of Human-Computer Interaction &amp; Design</strong><span>University of California, Irvine</span></li></ul></div>
-<div class="card">{icon("cog")}<h3>Business Process Improvement</h3>
-<p>My background in operational management and quality control developed into broader responsibilities for process analysis, measurement and redesign across financial services and healthcare.</p>
-<p class="qual-lbl">Qualification</p>
-<ul class="qual-list"><li><strong>Six Sigma Black Belt</strong><span>Qualtec</span></li></ul></div>
-<div class="card">{icon("layers")}<h3>Product &amp; Technology Delivery</h3>
-<p>My experience includes business analysis, requirements development, software development, systems integration and enterprise technology implementation. I&rsquo;ve worked across business and technical teams to evaluate solutions, establish priorities and support delivery.</p>
-<p class="qual-lbl">Qualifications</p>
-<ul class="qual-list"><li><strong>Certified ScrumMaster (CSM)</strong><span>Scrum Alliance certification</span></li><li><strong>Certified Scrum Product Owner (CSPO)</strong><span>Mountain Goat Software</span></li></ul></div>
-<div class="card">{icon("shield")}<h3>Risk Management, AI Governance &amp; Privacy</h3>
-<p>Risk management has been part of my work in business operations, technology implementation and product evaluation. I&rsquo;ve extended that experience into AI governance, privacy management, AI management systems and the development of operational controls for AI-enabled workflows.</p>
-<p class="qual-lbl">Qualifications</p>
-<ul class="qual-list"><li><strong>Artificial Intelligence Governance Professional (AIGP)</strong><span>IAPP certification</span></li><li><strong>Certified Information Privacy Manager (CIPM)</strong><span>IAPP certification</span></li><li><strong>ISO/IEC 42001 Lead Implementer</strong><span>BSI training course certificate</span></li></ul></div>
+<p class="eyebrow">Professional experience</p>
+<h2>A foundation built across disciplines</h2>
+<p class="lede">My professional experience has developed through several complementary areas of practice. Each has strengthened my understanding of how organizations operate, how people interact with technology and what it takes to implement effective solutions.</p>
+<div class="grid two xp-grid">
+<div class="card xp"><h3>Business Operations &amp; Process Improvement</h3>
+<p>My background in business operations and Six Sigma established a foundation in understanding how work gets done, identifying sources of inefficiency and improving process performance.</p>
+<p>Working within financial services, I developed experience assessing business requirements, evaluating technology solutions, redesigning processes and addressing the operational challenges associated with systems implementation.</p>
+<p>These experiences continue to inform how I approach workflow architecture, performance measurement and continuous improvement.</p>
+<a class="more" href="/work/mortgage-document-governance/">Mortgage Document Governance &rarr;</a></div>
+<div class="card xp"><h3>Technology Implementation &amp; Product Delivery</h3>
+<p>Much of my career has involved connecting business requirements with technology capabilities.</p>
+<p>Working across business and technical teams, I have supported systems integration, requirements development, solution evaluation, software testing and implementation.</p>
+<p>My experience with project management, product ownership and Agile practices has strengthened my ability to connect strategic objectives with the practical decisions required to deliver effective solutions.</p>
+<a class="more" href="/work/wealth-migration-continuity/">Offline Account Balances &rarr;</a></div>
+<div class="card xp"><h3>Human-Centered Design &amp; Research</h3>
+<p>My graduate education in Human-Computer Interaction and Design expanded my understanding of the relationship between people, technology and organizational outcomes.</p>
+<p>Through research, I investigate how people work, what they need from technology and the factors that influence whether a solution becomes a meaningful part of their activities.</p>
+<p>This perspective is particularly important when designing AI-enabled workflows, where the effectiveness of a system depends not only on its technical capabilities but also on how people interact with it.</p>
+<a class="more" href="/work/healthcare-feedback-platform/">Digitizing Customer Feedback &rarr;</a></div>
+<div class="card xp"><h3>AI Research, Implementation &amp; Adoption</h3>
+<p>Building on my earlier work with emerging technologies, my research at Meta focused on voice-enabled interactions, assistant capabilities, privacy and technology adoption.</p>
+<p>Working with product, design, engineering and data science teams, I helped investigate how people engage with AI-enabled capabilities, what influences adoption and where technology creates friction within existing activities.</p>
+<p>This work reinforced the importance of behavioral measurement, understanding interactions within the context of complete workflows and evaluating technology against the outcomes people are trying to achieve.</p>
+<a class="more" href="/work/ai-voice-privacy-research/">AI Voice, Privacy &amp; Adoption &rarr;</a></div>
 </div>
-<p class="qual-also">Also: B.A., Organizational Leadership, Chapman University, Orange, CA</p>
 <h3 class="emp-h">Employment history</h3>
 <div class="prose exp-list" style="margin-top:12px">
 <ul>
@@ -821,21 +825,65 @@ about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <li>Earlier: New Century Mortgage, H&amp;R Block and Lender Processing Services</li>
 </ul>
 </div>
-<div class="actions"><a class="btn" href="/work/">Explore my professional portfolio</a></div>
 </div></section>
 
 <section><div class="wrap">
-<h2>Technical Fluency</h2>
-<p class="lede">I work directly with technology to investigate problems, evaluate solutions and build applications. My technical experience spans programming, data analysis, workflow automation and AI-assisted software development.</p>
+<p class="eyebrow">Education &amp; qualifications</p>
+<h2>A multidisciplinary professional foundation</h2>
+<p class="lede">My education and professional development reflect the different disciplines involved in improving business processes and implementing technology effectively.</p>
 <div class="grid two qual-grid">
-<div class="card"><h3>Programming &amp; Data</h3><p>Python, SQL, JavaScript, HTML/CSS</p></div>
-<div class="card"><h3>Workflow Automation</h3><p>n8n, Zapier, Microsoft Power Platform</p></div>
-<div class="card"><h3>AI-Assisted Development</h3><p>OpenAI Codex, Claude Code</p></div>
-<div class="card"><h3>AI Systems &amp; Integration</h3><p>AI APIs, agent workflows, application integration, evaluation</p></div>
+<div class="card qcard primary">{icon("person")}<h3>Human-Centered Design &amp; Research</h3>
+<ul class="qual-list"><li class="main"><strong>Master&rsquo;s in Human-Computer Interaction and Design</strong><span>University of California, Irvine</span></li></ul></div>
+<div class="card qcard primary">{icon("cog")}<h3>Business Process Improvement</h3>
+<ul class="qual-list"><li class="main"><strong>Six Sigma Black Belt</strong><span>Qualtec</span></li><li><strong>B.A., Organizational Leadership</strong><span>Chapman University, Orange, CA</span></li></ul></div>
+<div class="card qcard">{icon("layers")}<h3>Product &amp; Technology Delivery</h3>
+<ul class="qual-list"><li><strong>Certified ScrumMaster (CSM)</strong><span>Scrum Alliance certification</span></li><li><strong>Certified Scrum Product Owner (CSPO)</strong><span>Mountain Goat Software</span></li></ul></div>
+<div class="card qcard primary">{icon("shield")}<h3>AI Governance, Risk &amp; Privacy</h3>
+<ul class="qual-list"><li class="main"><strong>Artificial Intelligence Governance Professional (AIGP)</strong><span>IAPP certification</span></li><li><strong>Certified Information Privacy Manager (CIPM)</strong><span>IAPP certification</span></li><li><strong>ISO/IEC 42001 Lead Implementer training</strong><span>BSI training course certificate</span></li></ul></div>
 </div>
-<div class="actions" style="margin-top:28px"><a class="btn" href="/lab/">Explore my Lab projects</a></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="eyebrow">Technical fluency</p>
+<h2>Connecting requirements with implementation</h2>
+<div class="prose">
+<p>Understanding technology is an important part of designing effective business processes and AI-enabled workflows.</p>
+<p>My technical experience allows me to explore solutions directly, communicate with engineering and data science teams, evaluate implementation alternatives and develop working prototypes to investigate ideas.</p>
+</div>
+<div class="grid two tf-grid">
+<div class="tf"><h3>Software &amp; Data</h3><ul><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML and CSS</li><li>Data analysis and visualization</li><li>Application prototyping</li></ul></div>
+<div class="tf"><h3>Workflow Engineering &amp; Automation</h3><ul><li>Workflow design and orchestration</li><li>API and application integration</li><li>Process automation</li><li>n8n</li><li>Zapier</li><li>Microsoft Power Platform</li></ul></div>
+<div class="tf"><h3>AI-Assisted Development</h3><ul><li>Large language model integration</li><li>Agentic workflow design</li><li>AI-assisted software development</li><li>Application prototyping</li><li>Testing and evaluation</li></ul></div>
+<div class="tf"><h3>Systems Implementation</h3><ul><li>Business and system requirements</li><li>Solution and vendor assessment</li><li>Systems integration</li><li>Software testing</li><li>Implementation readiness</li><li>Performance measurement</li></ul></div>
+</div>
+<div class="actions" style="margin-top:28px"><a class="btn" href="/lab/">Explore the Lab</a></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Current focus</p>
+<h2>Designing effective AI-enabled workflows</h2>
+<div class="prose">
+<p>AI introduces new opportunities to improve how organizations operate, but realizing those opportunities requires more than introducing new technology into existing processes.</p>
+<p>My current work focuses on understanding where AI can provide meaningful value, designing and re-engineering workflows around human and AI capabilities, and establishing the measures and controls that support dependable operations.</p>
+<p>I bring together research, process improvement, workflow engineering and technology implementation to address both the effectiveness of AI-enabled systems and the conditions required for their successful adoption.</p>
+<p>Risk management, governance, privacy and continuous evaluation are integrated into this work, with the level of oversight reflecting the purpose and potential consequences of each system.</p>
+</div>
+<p class="focus-lbl">Areas of focus</p>
+<ul class="focus-list">
+<li>AI transformation and implementation</li>
+<li>Workflow architecture and process re-engineering</li>
+<li>Human-AI interaction and adoption</li>
+<li>Agentic workflow design and evaluation</li>
+<li>Business and technical performance measurement</li>
+<li>Integrated risk management and AI governance</li>
+</ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="callout"><h2 style="font-size:24px;text-wrap:balance;margin:0 0 .4em">Bringing disciplines together</h2><p>Effective technology implementation requires an understanding of business objectives, human needs, technical capabilities and operational constraints.</p><p>My approach draws from these different perspectives to help organizations design better ways of working and implement technology with greater confidence.</p></div>
+<div class="actions" style="margin-top:32px"><a class="btn" href="/approach/">Explore My Approach</a><a class="btn ghost" href="/work/">View My Work</a></div>
 </div></section>"""
-page("/about/", "About John Molendyk | AI Implementation & Process Improvement", "Professional experience, education and technical capabilities spanning business process improvement, enterprise technology implementation, applied AI research and AI governance.", about, "/about/")
+page("/about/", "About John Molendyk | AI Transformation & Workflow Architect", "Explore John Molendyk's background in AI transformation, workflow architecture, business process improvement, human-centered research, technology implementation and integrated AI governance.", about, "/about/")
 
 # ---------------------------------------------------------------- contact
 contact = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
