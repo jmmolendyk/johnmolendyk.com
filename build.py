@@ -819,7 +819,7 @@ page("/approach/", "My Approach | AI Transformation & Workflow Architecture | Jo
 # ---------------------------------------------------------------- about
 # About: set PHOTO = ("/assets/john-molendyk.jpg", "Alt text") once the photograph is provided (portrait ~3:4);
 # set RESUME_URL once a résumé file exists. Neither is rendered while unset: no placeholders, no inactive buttons.
-PHOTO = None
+PHOTO = ("/assets/john-molendyk.jpg", "Portrait of John Molendyk")
 RESUME_URL = None
 _about_btns = ('<a class="btn" href="%s">View r&eacute;sum&eacute;</a><a class="btn ghost" href="/approach/">My approach</a>' % RESUME_URL
                if RESUME_URL else '<a class="btn" href="/approach/">My approach</a>')
@@ -833,7 +833,7 @@ _about_text = f"""<p class="eyebrow">About me</p>
 </div>
 <div class="actions">{_about_btns}</div>"""
 if PHOTO:
-    _about_intro = f"""<div class="about-intro"><div class="about-intro-text">{_about_text}</div><img class="about-photo" src="{PHOTO[0]}" alt="{PHOTO[1]}" width="360" height="480"></div>"""
+    _about_intro = f"""<div class="about-intro"><div class="about-intro-text">{_about_text}</div><img class="about-photo" src="{PHOTO[0]}" alt="{PHOTO[1]}" width="763" height="1018"></div>"""
 else:
     _about_intro = _about_text
 
