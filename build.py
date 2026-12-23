@@ -880,12 +880,12 @@ about = f"""<section class="hero ab-hero"><div class="wrap">
 
 <section class="ab"><div class="wrap">
 <h2>Technical fluency</h2>
-<div class="prose"><p>I work directly with technology to investigate problems, evaluate solutions and build applications.</p></div>
+<div class="prose"><p>My technical background allows me to work directly with technology when investigating problems, evaluating solutions and developing prototypes.</p></div>
 <div class="grid four tf-compact">
-<div class="tf"><h3>Programming &amp; Data</h3><p>Python, SQL, JavaScript, HTML/CSS</p></div>
-<div class="tf"><h3>Workflow Automation</h3><p>n8n, Zapier, Microsoft Power Platform</p></div>
-<div class="tf"><h3>AI-Assisted Development</h3><p>OpenAI Codex, Claude Code</p></div>
-<div class="tf"><h3>AI Systems &amp; Integration</h3><p>AI APIs, agent workflows, application integration and evaluation</p></div>
+<div class="tf"><h3>Programming &amp; Data</h3><p>Proficient in HTML and CSS, with practical experience using SQL, Python and JavaScript.</p></div>
+<div class="tf"><h3>Workflow Automation</h3><p>Hands-on experience designing and building workflows using n8n, Zapier and Microsoft Power Platform.</p></div>
+<div class="tf"><h3>AI-Assisted Development</h3><p>Using OpenAI Codex and Claude Code to develop, test and refine applications.</p></div>
+<div class="tf"><h3>AI Systems &amp; Integration</h3><p>Practical experience with AI APIs, application integration, agent workflows and evaluation.</p></div>
 </div>
 <div class="actions" style="margin-top:32px"><a class="btn" href="/lab/">Explore the Lab</a></div>
 </div></section>"""
