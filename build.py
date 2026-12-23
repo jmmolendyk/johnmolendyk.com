@@ -742,63 +742,16 @@ page("/work/", "Selected Work | Workflow Architecture &amp; AI Transformation | 
 # ---------------------------------------------------------------- approach
 approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <p class="eyebrow">My approach</p>
-<h1 style="text-wrap:balance">Transforming how work gets done</h1>
-<p class="hero-sub">Connecting business objectives, human capabilities and technology through thoughtful workflow architecture.</p>
+<h1 style="text-wrap:balance">Implementing the right solutions in the right way</h1>
 <div class="prose">
-<p>Effective AI transformation begins with understanding the work an organization performs, the outcomes it needs to achieve and the challenges that prevent it from operating effectively.</p>
-<p>My approach brings together business process improvement, human-centered research and technology implementation to identify meaningful opportunities, design better workflows and establish the conditions for dependable operations.</p>
-<p>Rather than treating AI as an isolated technology initiative, I approach it as part of a broader effort to improve how people, information, decisions and technology work together.</p>
+<p>The intended business outcome should guide decisions about where and how we apply AI. Understanding the work, what needs to improve and what constitutes success informs both the investment in AI and the design of the solution.</p>
 </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-<p class="eyebrow">Foundational principles</p>
-<h2>Three perspectives on effective transformation</h2>
-<p class="lede">Improving organizational performance through technology requires understanding the business, the people performing the work and the systems that support them. Each perspective contributes to a more complete understanding of the problem and the opportunities for improvement.</p>
-<div class="found2">
-<div class="found2-text">
-<h3>Connecting Business and Technology</h3>
-<p>Technology decisions should be informed by what an organization is trying to accomplish.</p>
-<p>Throughout my career, I have worked across business and technical disciplines, translating organizational needs into requirements, evaluating implementation alternatives and helping teams make informed decisions about technology.</p>
-<p>This requires understanding existing processes, operational dependencies, information requirements, business constraints and the measures that define success.</p>
-<p>The objective is to ensure that technology capabilities contribute to meaningful business outcomes.</p>
-<h3>Understanding People and Their Work</h3>
-<p>The effectiveness of technology depends in part on how well it supports the people using it.</p>
-<p>Human-centered research helps uncover how people perform their work, make decisions, manage exceptions and interact with existing systems. It also helps identify differences between how a process is intended to operate and how it actually operates.</p>
-<p>When introducing AI, understanding these interactions becomes particularly important. AI may change responsibilities, introduce new decisions, create additional dependencies or alter how people move through a workflow.</p>
-<p>These changes need to be understood and deliberately designed rather than left to emerge during implementation.</p>
-<h3>Designing for Operational Effectiveness</h3>
-<p>A successful demonstration of technology does not necessarily represent a successful operational solution.</p>
-<p>Implementation requires consideration of integration, reliability, information quality, performance, exceptions, ownership, maintenance and the ability to manage change over time.</p>
-<p>My approach draws from business process improvement, systems implementation and product delivery to address these requirements throughout the lifecycle.</p>
-<p>The objective is to develop solutions that can operate effectively within the environment for which they are intended.</p>
-</div>
-<figure class="found2-visual" role="img" aria-label="Three overlapping perspectives, Business and Process, People and Research, and Technology and Implementation, intersecting at Effective AI Transformation">
-<svg viewBox="0 0 420 400" aria-hidden="true">
-<circle cx="158" cy="150" r="118" fill="#1f46c9" fill-opacity=".16" stroke="#1f46c9" stroke-width="2"/>
-<circle cx="262" cy="150" r="118" fill="#f2a516" fill-opacity=".26" stroke="#c98500" stroke-width="2"/>
-<circle cx="210" cy="240" r="118" fill="#17359a" fill-opacity=".18" stroke="#17359a" stroke-width="2"/>
-<g font-family="IBM Plex Sans, Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#12151b" text-anchor="middle">
-<text x="104" y="112">Business</text><text x="104" y="131">and Process</text>
-<text x="316" y="112">People</text><text x="316" y="131">and Research</text>
-<text x="210" y="300">Technology</text><text x="210" y="319">and Implementation</text>
-<g fill="#12307f" font-size="13.5"><text x="210" y="168">Effective</text><text x="210" y="185">AI</text><text x="210" y="202">Transformation</text></g>
-</g>
-</svg>
-<figcaption>Complementary perspectives, not separate stages or services.</figcaption>
-</figure>
-</div>
-</div></section>
-
-<section><div class="wrap">
-<p class="eyebrow">Workflow architecture</p>
 <h2>Designing the workflow, not just the automation</h2>
 <div class="prose">
-<p>Introducing AI into an existing process creates an opportunity to reconsider how the work itself is structured.</p>
-<p>Automating an individual activity may improve its efficiency, but it does not necessarily improve the effectiveness of the broader process. In some cases, introducing automation without examining the surrounding workflow can create new dependencies, transfer work elsewhere or introduce additional operational risks.</p>
-<p>Workflow architecture examines the activities, information, decisions, responsibilities and technology that contribute to an operational outcome.</p>
-<p>This includes determining where human judgment is valuable, where AI can perform work effectively, where conventional software remains appropriate and how these different capabilities should interact.</p>
-<p>The objective is to design a workflow that performs effectively as a whole, rather than optimizing individual activities in isolation.</p>
+<p>Start with the intended business outcome and examine how the work needs to change to achieve it. This establishes where AI can contribute, what other capabilities are needed and how they should work together.</p>
 </div>
 <h3 class="sub-h">Elements of workflow architecture</h3>
 <div class="wa" role="group" aria-label="Six interconnected elements of workflow architecture surrounding the intended business outcome">
@@ -808,172 +761,35 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
-<p class="eyebrow">Transformation methodology</p>
-<h2>An iterative approach to AI implementation</h2>
-<div class="prose">
-<p>AI transformation benefits from a structured but adaptable approach. The depth of assessment, design, testing and oversight should reflect the complexity and potential consequences of the workflow.</p>
-<p>The following five activities describe how I approach the transformation lifecycle.</p>
-</div>
-<figure class="lifecycle lc-five" role="group" aria-label="Five-activity lifecycle with feedback from monitoring into assessment and design, and governance throughout">
-<div class="lc-panel">
-<div class="lc-gov">Integrated governance &amp; risk management, throughout</div>
-<ol class="lc-steps">
-<li><span class="lc-n">1</span>Research &amp; Assess</li>
-<li><span class="lc-n">2</span>Design &amp; Re-engineer</li>
-<li><span class="lc-n">3</span>Implement &amp; Validate</li>
-<li><span class="lc-n">4</span>Deploy &amp; Enable</li>
-<li><span class="lc-n">5</span>Monitor &amp; Improve</li>
-</ol>
-<div class="lc-fb" aria-hidden="true"><span class="lc-line"></span><span class="lc-tick t2"></span><span class="lc-fb-label">Monitoring feeds back into assessment and design</span></div>
-<p class="lc-note">&#8634; Operational monitoring feeds back into assessment and design.</p>
-</div>
-<figcaption>Implementation is iterative and informed by evidence, not a strictly linear sequence.</figcaption>
-</figure>
-<div class="phases">
-<details class="phase"><summary><span class="ph-n">01</span><span class="ph-t"><h3>Research &amp; Assess</h3><span class="ph-s">Understand the existing environment before determining what should change.</span></span></summary><div class="ph-body"><ul><li>Establish business objectives and intended outcomes.</li><li>Examine existing processes, information flows and dependencies.</li><li>Investigate user needs, behaviors and operational challenges.</li><li>Establish baseline measures of process performance.</li><li>Identify opportunities where AI or other technologies may provide meaningful value.</li><li>Assess feasibility, constraints and potential risks.</li></ul><p class="ph-out"><strong>Intended outcome:</strong> A clear understanding of the problem, opportunity and conditions for success.</p></div></details>
-<details class="phase"><summary><span class="ph-n">02</span><span class="ph-t"><h3>Design &amp; Re-engineer</h3><span class="ph-s">Develop a future-state workflow informed by the findings of the assessment.</span></span></summary><div class="ph-body"><ul><li>Redesign activities, responsibilities and information flows.</li><li>Determine the appropriate roles of people, AI and conventional software.</li><li>Define decision logic, business rules and exception handling.</li><li>Identify technical requirements and integration dependencies.</li><li>Establish performance criteria and operational boundaries.</li><li>Incorporate risk management and governance requirements into the design.</li></ul><p class="ph-out"><strong>Intended outcome:</strong> A documented workflow architecture with defined requirements, responsibilities and success criteria.</p></div></details>
-<details class="phase"><summary><span class="ph-n">03</span><span class="ph-t"><h3>Implement &amp; Validate</h3><span class="ph-s">Translate the workflow architecture into a working solution and gather evidence of its effectiveness.</span></span></summary><div class="ph-body"><ul><li>Develop, configure or integrate the required technology.</li><li>Establish controlled testing environments.</li><li>Evaluate individual components and end-to-end workflow performance.</li><li>Test normal conditions, exceptions and failure scenarios.</li><li>Validate human interactions and operational handoffs.</li><li>Assess performance against established acceptance criteria.</li></ul><p class="ph-out"><strong>Intended outcome:</strong> Evidence that the solution can perform its intended function within defined conditions.</p></div></details>
-<details class="phase"><summary><span class="ph-n">04</span><span class="ph-t"><h3>Deploy &amp; Enable</h3><span class="ph-s">Introduce the solution into its intended operating environment with appropriate controls and support.</span></span></summary><div class="ph-body"><ul><li>Establish operational ownership and responsibilities.</li><li>Define deployment scope and capacity.</li><li>Prepare users and operators for changes to their work.</li><li>Establish monitoring, escalation and fallback procedures.</li><li>Evaluate pilot results against production readiness criteria.</li><li>Expand deployment as evidence supports increased use.</li></ul><p class="ph-out"><strong>Intended outcome:</strong> An operational solution with defined ownership, appropriate controls and evidence supporting its deployment.</p></div></details>
-<details class="phase"><summary><span class="ph-n">05</span><span class="ph-t"><h3>Monitor &amp; Improve</h3><span class="ph-s">Evaluate performance over time and adapt the workflow as business needs, technology and operating conditions change.</span></span></summary><div class="ph-body"><ul><li>Monitor business and technical performance.</li><li>Evaluate adoption and human-AI interactions.</li><li>Investigate failures, exceptions and unexpected outcomes.</li><li>Monitor operating costs and resource consumption.</li><li>Reassess risks and controls as conditions change.</li><li>Identify and validate opportunities for continuous improvement.</li></ul><p class="ph-out"><strong>Intended outcome:</strong> A workflow that can be evaluated, managed and improved throughout its operational life.</p></div></details>
-</div>
-</div></section>
-
 <section><div class="wrap">
-<p class="eyebrow">Human-AI interaction</p>
 <h2>Designing around the strengths and limitations of people and AI</h2>
 <div class="prose">
-<p>The introduction of AI changes more than the technology available to an organization. It can change how people perform their work, the decisions they make and the responsibilities they hold.</p>
-<p>Effective workflow design requires determining how different capabilities can contribute to the intended outcome.</p>
-<p>AI may be appropriate for activities involving information extraction, classification, synthesis, pattern identification or assistance with decision-making. People may be required to provide contextual understanding, exercise judgment, resolve ambiguity or take responsibility for consequential decisions.</p>
-<p>Conventional software and deterministic business rules also remain important where consistency, predictability or precise execution is required.</p>
-<p>The appropriate allocation of work depends on the purpose of the workflow, the capabilities of its components and the consequences of errors or unexpected outcomes.</p>
+<p>Effective workflows account for what people and AI do well, where each has limitations and how they work together. Decisions about responsibilities, human judgment and intervention should reflect the nature of the work and the consequences of error.</p>
 </div>
-<h3 class="sub-h">Designing the interactions</h3>
-<div class="prose">
-<p>Human-AI workflow architecture should consider:</p>
-<ul>
-<li>What information people and AI require to perform their responsibilities.</li>
-<li>How work moves between people, AI agents and conventional applications.</li>
-<li>Where human judgment, review or authorization is required.</li>
-<li>How uncertainty, exceptions and failures are communicated.</li>
-<li>Whether users can understand, challenge or correct AI-generated outcomes.</li>
-<li>How the system supports effective adoption without introducing unnecessary friction.</li>
-</ul>
-<p>Human oversight should be designed into the workflow where it serves a meaningful operational or risk management purpose, rather than added indiscriminately.</p>
-</div>
-<figure class="lanes-fig">
-<div class="lanes" role="group" aria-label="Illustrative workflow showing handoffs between human judgment, AI assistance and conventional software">
-<div class="lane-bg l1"></div><div class="lane-bg l2"></div><div class="lane-bg l3"></div>
-<div class="lane-label ll1">Human judgment &amp; accountability</div>
-<div class="lane-label ll2">AI capabilities &amp; assistance</div>
-<div class="lane-label ll3">Conventional software &amp; business rules</div>
-<div class="step s-sw" style="grid-row:3;grid-column:2"><span class="lane-tag">Software &amp; rules</span><b>1</b><p>Receives the request and applies business rules and validation.</p><span class="handoff">Hands off to AI</span></div>
-<div class="step s-ai" style="grid-row:2;grid-column:3"><span class="lane-tag">AI</span><b>2</b><p>Extracts information, classifies the request and drafts a recommendation.</p><span class="handoff">Returns to rules</span></div>
-<div class="step s-sw" style="grid-row:3;grid-column:4"><span class="lane-tag">Software &amp; rules</span><b>3</b><p>Routes by rule: routine items continue, while exceptions and consequential items go to a person.</p><span class="handoff">Hands off to a person</span></div>
-<div class="step s-hu" style="grid-row:1;grid-column:5"><span class="lane-tag">Human</span><b>4</b><p>Reviews the recommendation, resolves ambiguity and authorizes consequential decisions.</p><span class="handoff">Returns to software</span></div>
-<div class="step s-sw" style="grid-row:3;grid-column:6"><span class="lane-tag">Software &amp; rules</span><b>5</b><p>Records the outcome, triggers the next steps and feeds measures to monitoring.</p></div>
-</div>
-<figcaption>An illustrative example only. Different workflows allocate responsibilities differently, depending on their purpose and the consequences of error.</figcaption>
-</figure>
 </div></section>
 
 <section class="band"><div class="wrap">
-<p class="eyebrow">Governance integrated by design</p>
 <h2>Matching governance to consequence</h2>
 <div class="prose">
-<p>Governance should help organizations make informed decisions about how AI is designed, implemented and operated.</p>
-<p>The effort required to govern an AI system should reflect its purpose, complexity, operating environment and potential consequences. Applying the same level of oversight to every use of AI can create unnecessary cost and friction, while insufficient oversight can expose an organization to avoidable risks.</p>
-<p>My Progressive AI Governance approach establishes a foundation of visibility, accountability and responsible use, with additional controls and evidence introduced as the significance of an AI system increases.</p>
-</div>
-<div class="gov-levels" role="group" aria-label="Three levels of governance with progressively increasing oversight, evidence and control">
-<div class="gl gl1"><span class="gl-meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span><h3>Foundational Governance</h3><p class="gl-lead">Establish organizational visibility and the basic conditions for responsible AI use.</p><p>This includes policies, inventories, ownership, acceptable use, information handling and appropriate boundaries for experimentation.</p></div>
-<div class="gl gl2"><span class="gl-meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><h3>Managed AI</h3><p class="gl-lead">Introduce structured oversight for AI-enabled workflows that contribute to business operations.</p><p>This includes documented requirements, risk assessments, performance criteria, operational controls, testing, monitoring and defined responsibilities.</p></div>
-<div class="gl gl3"><span class="gl-meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><h3>Assured AI</h3><p class="gl-lead">Apply greater rigor to consequential systems where failures or unintended outcomes could have significant impacts.</p><p>This may include more extensive validation, independent review, traceability, evidence requirements, formal change controls and ongoing assurance activities.</p></div>
-</div>
-<p class="gl-caption">Oversight, evidence and operational control increase with the significance of the system. The levels are not organizational maturity stages: different AI systems within the same organization may call for different levels.</p>
-<div class="prose">
-<p>These levels represent a practical, adaptable governance approach rather than a replacement for legal requirements or formal management system standards.</p>
-<p>Applicable laws, regulations, contractual obligations and organizational policies must be considered independently of the governance level assigned to a workflow.</p>
-<p>My approach draws from established AI governance and risk management practices, including the NIST AI Risk Management Framework and ISO/IEC 42001, with consideration of applicable requirements such as the EU AI Act.</p>
-<p class="note">Progressive AI Governance is my own working approach. It is not a certified or independently validated framework.</p>
+<p>The extent of governance should reflect how AI is used and the consequences of its failure. Integrating appropriate controls into workflow design and operation supports dependable performance without imposing unnecessary effort.</p>
 </div>
 </div></section>
 
 <section><div class="wrap">
-<p class="eyebrow">Performance &amp; business value</p>
 <h2>Connecting technical performance with business outcomes</h2>
 <div class="prose">
-<p>AI implementation should be evaluated against the outcomes the organization intends to achieve.</p>
-<p>Technical measures are important for understanding the performance of individual AI capabilities, but they do not independently establish whether the surrounding business process has improved.</p>
-<p>My approach connects business performance, workflow performance and technical performance to provide a more complete understanding of the effectiveness of a solution.</p>
-</div>
-<div class="layers" role="group" aria-label="Technical performance contributes to workflow performance, which contributes to business outcomes">
-<div class="layer lay1"><h3>Technical Performance</h3><p class="lay-lead">Evaluate whether individual technical components perform within their defined requirements.</p><p class="lay-ex">Example measures</p><ul><li>Accuracy and task-specific evaluation results</li><li>Latency</li><li>Reliability and availability</li><li>Resource consumption</li><li>Cost per execution</li><li>Compliance with operational boundaries</li></ul></div>
-<div class="lay-arrow" aria-hidden="true">&rarr;</div>
-<div class="layer lay2"><h3>Workflow Performance</h3><p class="lay-lead">Evaluate how effectively the complete workflow operates.</p><p class="lay-ex">Example measures</p><ul><li>Successful workflow completion</li><li>Exception frequency</li><li>Escalation and intervention rates</li><li>Handoff effectiveness</li><li>Human review effort</li><li>Workflow reliability</li></ul></div>
-<div class="lay-arrow" aria-hidden="true">&rarr;</div>
-<div class="layer lay3"><h3>Business Performance</h3><p class="lay-lead">Evaluate whether the solution contributes to meaningful organizational outcomes.</p><p class="lay-ex">Example measures</p><ul><li>Process cycle time</li><li>Service quality</li><li>Operational cost</li><li>Error and rework rates</li><li>Customer experience</li><li>Capacity and throughput</li></ul></div>
-</div>
-<p class="gl-caption">Technical performance contributes to workflow effectiveness, which in turn contributes to business outcomes. Improvement at one level does not automatically guarantee improvement at another.</p>
-<div class="prose">
-<p>Measures should be selected according to the intended purpose of the system. Wherever practical, baseline performance should be established before implementation so that changes can be evaluated against meaningful evidence.</p>
-<p>Performance measures should also inform decisions about deployment readiness, changes in operating capacity and continued investment in the solution.</p>
+<p>Technical performance matters in the context of what the organization is trying to achieve. Establishing measures at both levels gives us a basis for determining whether an AI-enabled workflow is delivering its intended value.</p>
 </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-<p class="eyebrow">Operational readiness</p>
-<h2>Establishing the conditions for dependable operations</h2>
+<h2>Putting these principles into practice</h2>
 <div class="prose">
-<p>A prototype demonstrates that an idea may be technically feasible. Moving that idea into production requires evidence that it can operate effectively within its intended environment.</p>
-<p>Production readiness involves understanding not only whether a system works, but also the conditions under which it works, how failures will be managed and who is responsible for its ongoing operation.</p>
-<p>For AI-enabled and agentic workflows, this requires particular attention to operational boundaries, uncertainty, information quality, tool permissions, human intervention, monitoring and the management of unexpected behavior.</p>
-</div>
-<h3 class="sub-h">Operational readiness considerations</h3>
-<ul class="ready-list">
-<li>Clearly defined purpose and intended use</li>
-<li>Business and technical acceptance criteria</li>
-<li>Documented responsibilities and ownership</li>
-<li>Operational boundaries and authorization controls</li>
-<li>Evidence from testing and evaluation</li>
-<li>Exception handling and fallback procedures</li>
-<li>Monitoring, observability and traceability</li>
-<li>Operating cost and capacity management</li>
-<li>Change management and continuous evaluation</li>
-</ul>
-<div class="prose" style="margin-top:28px">
-<p>Deployment decisions should be informed by evidence. Pilot programs provide an opportunity to evaluate performance under controlled conditions before increasing operational scope or capacity.</p>
-<p>A solution should be designed not only to perform its intended function, but also to be understood, monitored, managed and improved by the organization responsible for it.</p>
-<div class="actions"><a class="btn" href="/lab/">Explore Applied Workflow Research</a></div>
-</div>
-</div></section>
-
-<section><div class="wrap">
-<p class="eyebrow">Applied research &amp; development</p>
-<h2>Developing practical methods for AI transformation</h2>
-<div class="prose">
-<p>My ongoing research and development explores how these principles can be translated into practical tools, methodologies and working examples.</p>
-<p>Current areas of exploration include agent workflow architecture, structured AI assessments, operational readiness, AI inventories and continuous evaluation.</p>
-<p>These projects provide opportunities to investigate implementation challenges, evaluate design alternatives and develop methods that connect business process improvement with responsible AI implementation.</p>
-</div>
-<div class="grid four lab-areas" style="margin-top:28px">
-<div class="area"><h3>Agent Workflow Architecture</h3></div>
-<div class="area"><h3>Structured AI Assessment</h3></div>
-<div class="area"><h3>AI and Agent Inventories</h3><p><a href="/lab/ai-register/">See the Agent Register &rarr;</a></p></div>
-<div class="area"><h3>Operational Readiness and Continuous Evaluation</h3></div>
+<p>These principles inform my work in AI workflow design, implementation and evaluation.</p>
 </div>
 <div class="actions" style="margin-top:28px"><a class="btn" href="/lab/">Explore the Lab</a></div>
-</div></section>
-
-<section class="band"><div class="wrap">
-<div class="callout"><h2 style="font-size:24px;text-wrap:balance;margin:0 0 .4em">Understanding the work. Designing the workflow. Improving the outcome.</h2>
-<p>AI transformation is an opportunity to reconsider how people, processes and technology work together.</p>
-<p>By combining business process improvement, human-centered research, technology implementation and integrated governance, organizations can make more informed decisions about where AI belongs, how it should be implemented and how its effectiveness should be evaluated.</p>
-<p>My approach is grounded in understanding the work, designing for the intended outcome and continuously improving based on evidence.</p></div>
-<div class="actions" style="margin-top:32px"><a class="btn" href="/work/">Explore My Work</a><a class="btn ghost" href="/lab/">Explore the Lab</a><a class="btn ghost" href="/contact/">Get in Touch</a></div>
 </div></section>"""
-page("/approach/", "My Approach | AI Transformation & Workflow Architecture | John Molendyk", "An approach to AI transformation that integrates workflow architecture, business process improvement, human-centered research, technology implementation, progressive AI governance and continuous evaluation.", approach, "/approach/")
+page("/approach/", "My Approach | AI Transformation & Workflow Architecture | John Molendyk", "An approach to AI implementation that starts with the intended business outcome: designing the workflow, allocating work between people and AI, matching governance to consequence and measuring business value.", approach, "/approach/")
 
 # ---------------------------------------------------------------- about
 about = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
