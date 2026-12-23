@@ -683,3 +683,5 @@ textarea { min-height: 150px; resize: vertical; }
 .about-intro { display: grid; grid-template-columns: 65fr 35fr; gap: 56px; align-items: start; }
 .about-photo { width: 100%; max-width: 360px; aspect-ratio: 3 / 4; height: auto; object-fit: cover; border-radius: 10px; justify-self: end; }
 @media (max-width: 860px) { .about-intro { grid-template-columns: 1fr; gap: 32px; } .about-photo { justify-self: start; max-width: 320px; } }
+.about-photo { max-width: 260px; }
+@media (max-width: 860px) { .about-photo { max-width: 240px; } }
