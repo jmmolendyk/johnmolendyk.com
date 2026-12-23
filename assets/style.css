@@ -591,3 +591,16 @@ textarea { min-height: 150px; resize: vertical; }
 @media (max-width: 860px) { .lab-grid.lab-grid-3 { grid-template-columns: 1fr; } }
 .lab-feature .tag, .lab-mini .tag { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .lab-mini .tag { display: block; }
+
+/* Home refinement */
+.home-disc { margin-top: 32px; }
+.home-gov { margin-top: 28px; }
+.glue-four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 860px) { .glue-four { grid-template-columns: repeat(2, 1fr); } }
+.lab-feature-home { display: grid; grid-template-columns: 1.35fr 1fr; gap: 36px; align-items: center; text-decoration: none; color: inherit; margin-bottom: 28px; }
+.lab-feature-home:hover { color: inherit; }
+.lab-feature-home:hover .lab-feature-media { border-color: var(--blue); }
+.lab-feature-home .lab-feature-body h3 { font-size: 28px; margin: 0 0 .4em; }
+.lab-feature-home .lab-feature-body p { font-size: 18px; color: var(--muted); margin: 0; }
+@media (max-width: 860px) { .lab-feature-home { grid-template-columns: 1fr; gap: 20px; } }
+.lab-home-more .lab-mini { display: block; }

@@ -397,39 +397,34 @@ def work_card(c):
 
 HOME_CARD = {
     "ai-voice-privacy-research": dict(
-        cat="AI Research &amp; Adoption", title="AI Voice, Privacy &amp; Adoption",
-        desc="Human-AI interaction, behavioral research and technology adoption.",
-        stat="50%+", note="Of high-priority items in a subsequent planning cycle directly informed by research.",
-        tags=["AI Adoption", "Behavioral Observability", "Research"]),
+        cat="AI Research &amp; Adoption", title="Understanding AI Adoption &amp; Human-AI Interaction",
+        desc="Investigating how workflow completeness, system performance and trust influence AI adoption.",
+        stat=None, note=None),
     "wealth-migration-continuity": dict(
         cat="Technology Implementation", title="Offline Account Balances",
-        desc="Systems integration, implementation, operational risk and reliability.",
-        stat="Zero", note="Financial losses across three data migration weekends.",
-        tags=["Systems Integration", "Risk Management", "Delivery"]),
+        desc="Maintaining access to critical account information during complex data migrations.",
+        stat="Zero", note="Financial losses across three migration weekends."),
     "healthcare-feedback-platform": dict(
         cat="Process Improvement", title="Digitizing Customer Feedback",
-        desc="Workflow transformation, process improvement and customer experience.",
-        stat="1,000+", note="Provider sites digitized for near real-time feedback.",
-        tags=["Process Improvement", "Research", "Technology Delivery"]),
+        desc="Improving the collection and availability of customer feedback.",
+        stat="1,000+", note="Provider sites digitized."),
     "mortgage-document-governance": dict(
-        cat="Process Transformation", title="Mortgage Document Governance",
-        desc="Business process re-engineering, information management and technology delivery.",
-        stat="Under 5 months", note="Delivered against an original 18-month IT estimate.",
-        tags=["Process Design", "Technology Implementation"]),
+        cat="Process Transformation", title="Mortgage Document Management",
+        desc="Redesigning document management processes and implementing a technology solution.",
+        stat="Under 5 months", note="Against an original 18-month IT estimate."),
 }
 
 
 def home_card(c):
     h = HOME_CARD[c["slug"]]
     lg, lg_alt = c["logo"]
-    pills = '<div class="tags">' + "".join("<span>%s</span>" % t for t in h["tags"]) + "</div>"
+    stat = '<div class="stat">%s<small>%s</small></div>' % (h["stat"], h["note"]) if h["stat"] else ""
     return f"""<a class="card work-card home-card" href="/work/{c['slug']}/">
 <div class="card-logo"><img class="logo-{lg}" src="/assets/logos/{lg}.png" alt="{lg_alt} logo"></div>
 <span class="tag">{h['cat']}</span>
 <h3>{h['title']}</h3>
 <p class="muted">{h['desc']}</p>
-<div class="stat">{h['stat']}<small>{h['note']}</small></div>
-{pills}
+{stat}
 <span class="more">Read the case &rarr;</span>
 </a>"""
 
@@ -603,15 +598,21 @@ LAB_COPY = {
 LAB_BY_SLUG = {e["slug"]: e for e in LAB}
 LAB_FEATURED = ["ai-register"]
 LAB_MORE = ["insights", "personal-kanban"]
-lab_mini = "".join(
+HOME_LAB = {
+    "ai-register": ("Agent Register", "An application for documenting AI systems and agents, establishing ownership and supporting lifecycle management."),
+    "insights": ("Insight", "Research and knowledge management."),
+    "personal-kanban": ("Personal Kanban", "Personal workflow design and task management."),
+}
+lab_home = f"""<a class="lab-feature lab-feature-home" href="/lab/ai-register/">
+<span class="lab-feature-media"><img src="/assets/lab/ai-register-overview.jpg" alt="Agent Register governance view showing agents organized by department" width="1280" height="720" loading="lazy"></span>
+<span class="lab-feature-body"><h3>{HOME_LAB['ai-register'][0]}</h3><p>{HOME_LAB['ai-register'][1]}</p></span>
+</a>
+<div class="grid two lab-home-more">""" + "".join(
     f"""<a class="lab-mini" href="/lab/{k}/">
 {thumb_html(LAB_BY_SLUG[k])}
-<span class="tag">{LAB_COPY[k]['cat']}</span>
-<h3>{LAB_COPY[k]['title']}</h3>
-<p class="muted">{LAB_COPY[k]['desc']}</p>
-</a>"""
-    for k in LAB_FEATURED + LAB_MORE
-)
+<h3>{HOME_LAB[k][0]}</h3>
+<p class="muted">{HOME_LAB[k][1]}</p>
+</a>""" for k in ("insights", "personal-kanban")) + "</div>"
 
 # ---------------------------------------------------------------- home
 # Insights: add entries here as articles are published. Nothing renders until then.
@@ -624,12 +625,11 @@ if INSIGHT_ARTICLES:
 insight_cta = '<div class="actions" style="margin-top:28px"><a class="btn" href="%s">Explore Insights</a></div>' % INSIGHTS_URL if INSIGHTS_URL else ""
 
 home = f"""<section class="hero"><div class="wrap">
-<h1 style="text-wrap:balance">AI Transformation &amp; Workflow Architecture</h1>
-<p class="hero-sub">Designing better ways for people, processes and technology to work together.</p>
-<p class="lede">With more than 20 years of experience connecting business and technology, I bring together business process improvement, human-centered research and technology implementation to help organizations transform how work gets done.</p>
-<p class="lede" style="margin-top:14px">My focus is on identifying meaningful opportunities for AI, designing and re-engineering workflows, and integrating technology in ways that improve business performance while managing risk.</p>
-<div class="mchips hero-creds"><span class="mchip">MS HCI+D</span><span class="mchip">Six Sigma Black Belt</span><span class="mchip">AIGP</span></div>
-<div class="actions"><a class="btn" href="/approach/">Explore My Approach</a><a class="btn ghost" href="/work/">View My Work</a></div>
+<p class="eyebrow">Research &middot; Process &middot; Technology &middot; Delivery</p>
+<h1 style="text-wrap:balance">AI Implementation &amp; Process Improvement</h1>
+<p class="lede">I help organizations improve how work is done and determine where and how AI can contribute to those improvements.</p>
+<p class="lede" style="margin-top:14px">More than 20 years of experience across financial services, healthcare and technology.</p>
+<div class="actions"><a class="btn" href="/work/">Explore my work</a><a class="btn ghost" href="/approach/">My approach</a></div>
 </div></section>
 
 <section class="proof" aria-label="Experience"><div class="wrap">
@@ -641,32 +641,17 @@ home = f"""<section class="hero"><div class="wrap">
 <li><img class="client-logo logo-alliance-healthcare" src="/assets/logos/alliance-healthcare.png" alt="Alliance Healthcare Services"></li>
 <li><img class="client-logo logo-b-braun" src="/assets/logos/b-braun.png" alt="B. Braun Medical"></li>
 </ul>
-<p class="proof-intro">My experience spans business process improvement, enterprise technology implementation, product development and applied AI research across financial services, healthcare and technology.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
 <p class="eyebrow">What I do</p>
-<h2>From business opportunity to operational reality</h2>
-<p class="lede">Effective AI transformation requires an understanding of how work gets done, where improvements can be made, and how people and technology can work together to achieve better outcomes.</p>
-<div class="cyc">
-<div class="card cyc-card c1"><span class="cyc-n">01</span><h3>Research &amp; Assessment</h3><p>Understand business objectives, existing processes, human behavior and organizational needs. Identify opportunities for improvement and assess where AI can provide meaningful value.</p></div>
-<div class="card cyc-card c2"><span class="cyc-n">02</span><h3>Workflow Architecture</h3><p>Design and re-engineer business processes to make effective use of human and AI capabilities. Define how activities, decisions, information and responsibilities come together within a workflow.</p></div>
-<div class="card cyc-card c3"><span class="cyc-n">03</span><h3>AI Implementation &amp; Enablement</h3><p>Translate business needs into practical technology solutions through workflow engineering, systems integration, testing and deployment. Address the human and organizational factors that influence successful adoption.</p></div>
-<div class="card cyc-card c4"><span class="cyc-n">04</span><h3>Performance &amp; Continuous Improvement</h3><p>Establish meaningful measures of success, evaluate business and technical performance, identify opportunities for improvement and support the ongoing evolution of operational systems.</p></div>
+<h2>From understanding problems to implementing solutions</h2>
+<div class="grid three home-disc">
+<div class="card cyc-card"><h3>Research &amp; Analysis</h3><p>Investigate how people work, what they need and how they interact with technology. Use qualitative and quantitative findings to inform decisions.</p></div>
+<div class="card cyc-card"><h3>Process &amp; Workflow Design</h3><p>Examine how work moves through an organization, identify problems and design more effective ways of working.</p></div>
+<div class="card cyc-card"><h3>AI &amp; Technology Implementation</h3><p>Evaluate solutions, address implementation requirements and establish whether technology delivers its intended results.</p></div>
 </div>
-<p class="cyc-caption">Four connected disciplines. What we learn in each informs the others.</p>
-<div class="cyc-gov">Risk management &amp; governance support all four disciplines</div>
-</div></section>
-
-<section><div class="wrap">
-<p class="eyebrow">Integrated by design</p>
-<h2>Building dependable AI systems</h2>
-<div class="prose" style="margin-bottom:28px">
-<p>AI governance is most effective when it informs how systems are designed, implemented and operated, rather than being introduced as a separate activity after decisions have been made.</p>
-<p>My approach integrates risk management, privacy, accountability, operational controls and continuous evaluation throughout the workflow lifecycle.</p>
-<p>The level of governance should reflect the purpose, complexity and potential consequences of the system.</p>
-</div>
-<div class="mbase"><div class="mpanel" aria-hidden="true"><svg viewBox="0 0 340 150" role="presentation">
+<div class="mbase home-gov"><div class="mpanel" aria-hidden="true"><svg viewBox="0 0 340 150" role="presentation">
 <defs>
 <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f9fd"/><stop offset="1" stop-color="#c7d4e7"/></linearGradient>
 <linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd988"/><stop offset="1" stop-color="#f0a014"/></linearGradient>
@@ -680,66 +665,51 @@ home = f"""<section class="hero"><div class="wrap">
 <path d="M293 75 L301 83 L317 64" fill="none" stroke="#f2a516" stroke-width="5.5"/>
 </g>
 <g stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".85"><path d="M26 46 H70 M116 46 H160 M206 46 H250 M26 102 H60 M116 102 H150 M206 102 H240" /></g>
-</svg></div><div><h3>Governance supports every stage</h3><p>Assessment, design, implementation and continuous improvement each draw on the same risk, privacy and accountability practices.</p><div class="mchips"><span class="mchip">AIGP</span><span class="mchip">CIPM</span><span class="mchip">ISO/IEC 42001 Lead Implementer</span></div></div>
-<ul class="mcaps mcaps-five"><li>Risk management</li><li>Privacy</li><li>Accountability</li><li>Operational controls</li><li>Continuous evaluation</li></ul></div>
+</svg></div><div><h3>Risk Management &amp; AI Governance</h3><p>Integrate risk assessment, accountability and operational controls throughout implementation, proportionate to how the technology is used and the consequences of its failure.</p></div></div>
+<div class="actions" style="margin-top:28px"><a class="btn" href="/approach/">Explore my approach</a></div>
 </div></section>
 
-<section class="band"><div class="wrap">
-<p class="eyebrow">Connecting disciplines</p>
-<h2>Bridging the gap between business and technology</h2>
+<section><div class="wrap">
+<h2>Working across disciplines</h2>
 <div class="prose">
-<p>Technology implementation requires more than technical expertise. It requires understanding business objectives, operational needs, human behavior and the constraints under which an organization operates.</p>
-<p>Throughout my career, I have worked across these disciplines, bringing together business stakeholders, researchers, designers, engineers and operational teams to translate complex requirements into practical solutions.</p>
+<p>Business and technical teams often approach the same problem from different perspectives. Much of my work has involved establishing a shared understanding of those problems and resolving differences before they affect implementation.</p>
 </div>
 <div class="glue">
-<ul class="glue-row glue-three"><li>Business and Operations</li><li>Research and Design</li><li>Engineering and Data Science</li></ul>
+<ul class="glue-row glue-four"><li>Leadership</li><li>Product</li><li>Engineering</li><li>Data Science</li></ul>
 <div class="glue-bar" aria-hidden="true"></div>
-<div class="glue-core"><span class="glue-pill">Workflow Architecture &amp; Transformation</span></div>
+<div class="glue-core"><span class="glue-pill">Evidence</span><span class="glue-pill">Requirements</span><span class="glue-pill">Decisions</span></div>
 <div class="glue-bar up" aria-hidden="true"></div>
-<ul class="glue-row glue-three glue-lower"><li>Product and Delivery</li><li>Risk and Compliance</li><li>Organizational Leadership</li></ul>
+<ul class="glue-row glue-four glue-lower"><li>Research</li><li>Design</li><li>Operations</li><li>Risk &amp; Compliance</li></ul>
 <blockquote class="quote glue-quote"><p>\u201cJohn has a great attention to detail and a unique ability to make complex topics easy to understand.\u201d</p><footer>Senior Manager, Project Development (ex-United Health Group), on the healthcare feedback platform</footer></blockquote>
 </div>
 </div></section>
 
-<section><div class="wrap">
-<p class="eyebrow">Selected work</p>
-<h2>Experience grounded in real business challenges</h2>
-<p class="lede">Selected projects from across financial services, healthcare and technology demonstrate my approach to research, process improvement, systems implementation and operational effectiveness.</p>
+<section class="band"><div class="wrap">
+<h2>Selected Work</h2>
 <div class="grid two" style="margin-top:28px">{"".join(home_card(c) for c in HOME_CASES)}</div>
-<div class="actions" style="margin-top:28px"><a class="btn" href="/work/">Explore All Case Studies</a></div>
-</div></section>
-
-<section class="band"><div class="wrap">
-<div class="lab-strip">
-<p class="eyebrow">From the Lab</p>
-<h2>Applied Research &amp; Development</h2>
-<p class="lede">Exploring ideas through working applications, workflow design and practical experimentation with AI.</p>
-<div class="grid three lab-grid lab-grid-3" style="margin-top:28px">{lab_mini}</div>
-<div class="actions" style="margin-top:28px"><a class="btn" href="/lab/">Explore the Lab</a></div>
-</div>
+<div class="actions" style="margin-top:28px"><a class="btn" href="/work/">Explore all case studies</a></div>
 </div></section>
 
 <section><div class="wrap">
-<p class="eyebrow">Insights</p>
-<h2>Perspectives on AI transformation</h2>
-<p class="lede">Exploring the intersection of business process improvement, human-centered design, AI implementation and governance.</p>
-<div class="prose"><p>My writing focuses on the practical challenges organizations face as they move from exploring AI capabilities to integrating AI into everyday operations.</p></div>
-<div class="card insight-card"><p class="tag">Featured article series</p><h3>AI Enablement &mdash; Moving Forward with Confidence</h3><p>A series exploring how organizations can identify meaningful opportunities for AI, redesign workflows and implement dependable systems.</p>{insight_articles}</div>
-{insight_cta}
+<p class="eyebrow">From the Lab</p>
+<h2>Applied AI &amp; Experimentation</h2>
+<p class="lede">Applications I&rsquo;ve built to address practical problems and explore the capabilities of AI and other technologies.</p>
+<div class="lab-home" style="margin-top:28px">{lab_home}</div>
+<div class="actions" style="margin-top:28px"><a class="btn" href="/lab/">Explore the Lab</a></div>
 </div></section>
 
 <section class="band"><div class="wrap">
-<div class="callout"><h2 style="font-size:24px;text-wrap:balance;margin:0 0 .4em">Better technology begins with a better understanding of the work.</h2><p>Meaningful AI transformation starts with understanding what an organization wants to accomplish, how work gets done, and where people and technology can contribute to better outcomes.</p><p>Explore my approach to workflow architecture, process improvement and responsible AI implementation.</p></div>
-<div class="actions" style="margin-top:32px"><a class="btn" href="/approach/">Explore My Approach</a><a class="btn ghost" href="/contact/">Get in Touch</a></div>
+<div class="callout"><h2 style="font-size:24px;text-wrap:balance;margin:0 0 .4em">Adding AI to a process isn&rsquo;t necessarily improving it.</h2><p>Understanding how work is done, what needs to change and how we will measure improvement should inform where and how we implement AI.</p></div>
+<div class="actions" style="margin-top:32px"><a class="btn" href="/approach/">My approach</a><a class="btn ghost" href="/contact/">Get in touch</a></div>
 </div></section>"""
 page(
     "/",
-    "John Molendyk | AI Transformation &amp; Workflow Architecture",
-    "AI transformation, workflow architecture and business process improvement. Combining human-centered research, technology implementation and integrated AI governance to design effective, dependable workflows.",
+    "John Molendyk | AI Implementation &amp; Process Improvement",
+    "AI implementation and business process improvement professional with more than 20 years of experience in research, workflow design, technology delivery and AI governance.",
     home,
     og={
-        "title": "John Molendyk | AI Transformation &amp; Workflow Architecture",
-        "desc": "AI transformation, workflow architecture and business process improvement, with human-centered research, technology implementation and integrated AI governance.",
+        "title": "John Molendyk | AI Implementation &amp; Process Improvement",
+        "desc": "Improving how work is done through research, process improvement and effective technology implementation.",
         "site_name": "John Molendyk",
         "image": SITE + "/assets/og-home.png",
         "width": 1200,
