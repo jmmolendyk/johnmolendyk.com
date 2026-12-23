@@ -590,20 +590,27 @@ def thumb_html(e):
     return '<div class="card-thumb tile">%s</div>' % icon(e["tile"])
 
 
-LAB_HOME = {
-    "email-automation": ("Applying AI classification and workflow automation to improve the routing and handling of incoming business communications.", ["AI Integration", "Process Automation"]),
-    "insights": ("A research and knowledge management application designed to collect, organize and synthesize information across the evolving AI landscape.", ["Research", "Knowledge Management"]),
-    "ai-register": ("Exploring how organizations can establish visibility, accountability and lifecycle management for AI systems and agents.", ["AI Inventory", "Lifecycle Management"]),
-    "personal-kanban": ("A human-centered productivity application exploring task organization, prioritization and interaction design.", ["Human-Centered Design", "Workflow Design"]),
+# Email Automation stays built at its own URL but is unlisted: not on the Lab page, the home preview or the sitemap.
+LAB_UNLISTED = {"email-automation"}
+LAB_COPY = {
+    "ai-register": dict(cat="AI Governance &amp; Workflow Management", title="AI Agent Register", cta="Explore the Agent Register",
+        desc="A practical tool for documenting AI agents, establishing ownership and maintaining visibility into their purpose, capabilities and operational controls."),
+    "insights": dict(cat="Information Management &amp; AI", title="Insight", cta="Explore Insight",
+        desc="An application for organizing information, exploring emerging topics and developing ideas from curated content."),
+    "personal-kanban": dict(cat="Productivity &amp; Application Design", title="Personal Kanban", cta="Explore Personal Kanban",
+        desc="A personal task management application designed to organize priorities and support daily planning across different areas of life."),
 }
+LAB_BY_SLUG = {e["slug"]: e for e in LAB}
+LAB_FEATURED = ["ai-register"]
+LAB_MORE = ["insights", "personal-kanban"]
 lab_mini = "".join(
-    f"""<a class="lab-mini" href="/lab/{e['slug']}/">
-{thumb_html(e)}
-<h3>{e['name']}</h3>
-<p class="muted">{LAB_HOME[e['slug']][0]}</p>
-<div class="tags">{"".join("<span>%s</span>" % t for t in LAB_HOME[e['slug']][1])}</div>
+    f"""<a class="lab-mini" href="/lab/{k}/">
+{thumb_html(LAB_BY_SLUG[k])}
+<span class="tag">{LAB_COPY[k]['cat']}</span>
+<h3>{LAB_COPY[k]['title']}</h3>
+<p class="muted">{LAB_COPY[k]['desc']}</p>
 </a>"""
-    for e in LAB
+    for k in LAB_FEATURED + LAB_MORE
 )
 
 # ---------------------------------------------------------------- home
@@ -705,17 +712,9 @@ home = f"""<section class="hero"><div class="wrap">
 <section class="band"><div class="wrap">
 <div class="lab-strip">
 <p class="eyebrow">From the Lab</p>
-<h2>Exploring ideas through applied research and development</h2>
-<p class="lede">The Lab is where I explore emerging AI capabilities, develop practical methodologies and experiment with how technology can improve the way we work.</p>
-<p class="lab-areas-intro">The Lab will ultimately represent four areas of applied work:</p>
-<div class="grid four lab-areas">
-<div class="area"><h3>Agent Workflow Architecture</h3><p>Designing, documenting and evaluating dependable agentic workflows.</p></div>
-<div class="area"><h3>AI Assessment Lab</h3><p>Exploring structured assessment, evidence and operational readiness.</p></div>
-<div class="area"><h3>AI &amp; Agent Inventories</h3><p>Supporting visibility, accountability and lifecycle management.</p></div>
-<div class="area"><h3>Applied AI &amp; Automation</h3><p>Experimenting with AI-assisted applications and workflow automation.</p></div>
-</div>
-<p class="lab-now">Projects available now</p>
-<div class="grid four lab-grid">{lab_mini}</div>
+<h2>Applied Research &amp; Development</h2>
+<p class="lede">Exploring ideas through working applications, workflow design and practical experimentation with AI.</p>
+<div class="grid three lab-grid lab-grid-3" style="margin-top:28px">{lab_mini}</div>
 <div class="actions" style="margin-top:28px"><a class="btn" href="/lab/">Explore the Lab</a></div>
 </div>
 </div></section>
@@ -1147,28 +1146,44 @@ def lab_tags(tags):
     return '<div class="tags">' + "".join("<span>%s</span>" % t for t in tags) + "</div>"
 
 
-lab_cards = "".join(
-    f"""<a class="card work-card" href="/lab/{e['slug']}/">
+def lab_feature(k):
+    e = LAB_BY_SLUG[k]; c = LAB_COPY[k]
+    img = e["lead_img"]
+    return f"""<article class="lab-feature">
+<a class="lab-feature-media" href="/lab/{k}/" tabindex="-1" aria-hidden="true"><img src="/assets/lab/{img[0]}.jpg" alt="" loading="eager"></a>
+<div class="lab-feature-body">
+<span class="tag">{c['cat']}</span>
+<h2>{c['title']}</h2>
+<p>{c['desc']}</p>
+<div class="actions"><a class="btn" href="/lab/{k}/">{c['cta']}</a></div>
+</div>
+</article>"""
+
+
+def lab_card(k):
+    e = LAB_BY_SLUG[k]; c = LAB_COPY[k]
+    return f"""<a class="card work-card lab-card" href="/lab/{k}/">
 {thumb_html(e)}
-<h3>{e['name']}</h3>
-<p class="muted">{e['summary']}</p>
-{lab_tags(e['tags'])}
-<span class="more">Details &rarr;</span>
+<span class="tag">{c['cat']}</span>
+<h3>{c['title']}</h3>
+<p class="muted">{c['desc']}</p>
+<span class="more">{c['cta']} &rarr;</span>
 </a>"""
-    for e in LAB
-)
-page("/lab/", "Lab | John Molendyk", "Apps built with AI and governed by design: working examples of building AI responsibly.",
+
+
+page("/lab/", "The Lab | Applied AI Research &amp; Development | John Molendyk", "Working applications and applied research exploring AI, workflow design, information management and productivity.",
      f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
-<p class="eyebrow">Lab</p>
-<h1>Things I build and make</h1>
-<p class="lede">Current projects built with modern AI tools: support tools, governance tools and personal projects.</p>
+<p class="eyebrow">The Lab</p>
+<h1>Applied Research &amp; Development</h1>
+<p class="lede">Exploring ideas through working applications, workflow design and practical experimentation with AI.</p>
 </div></section>
-<section style="padding-top:24px"><div class="wrap"><div class="grid two">{lab_cards}</div>
-<div class="prose" style="margin-top:48px"><h2>Technical fluency</h2>
-<p>My technical background spans software development, data analysis, systems integration and product delivery, built through close collaboration with engineering, data science, design and other stakeholders.</p>
-<p>Today I bring that experience to an AI-assisted development practice, using tools such as Codex and Claude Code to accelerate development, test ideas and improve solutions iteratively.</p>
-<p>I have worked with Python, SQL, JavaScript and HTML/CSS, and with automation and low-code tools including n8n, Zapier and Microsoft Power Platform.</p></div>
-<p class="note" style="margin-top:28px">For organization-level engagements and resources, see <a href="{FLOWHAUS}" target="_blank" rel="noopener">Flowhaus.ai</a>.</p></div></section>""",
+<section style="padding-top:24px"><div class="wrap">
+{"".join(lab_feature(k) for k in LAB_FEATURED)}
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Applications &amp; Experiments</h2>
+<div class="grid two lab-more" style="margin-top:24px">{"".join(lab_card(k) for k in LAB_MORE)}</div>
+</div></section>""",
      "/lab/")
 
 for e in LAB:
@@ -1232,7 +1247,7 @@ for old, new in REDIRECTS.items():
 # ---------------------------------------------------------------- site files
 urls = ["/", "/work/", "/approach/", "/about/", "/contact/"] + ["/work/%s/" % c["slug"] for c in CASES]
 if SHOW_LAB:
-    urls += ["/lab/"] + ["/lab/%s/" % e["slug"] for e in LAB]
+    urls += ["/lab/"] + ["/lab/%s/" % e["slug"] for e in LAB if e["slug"] not in LAB_UNLISTED]
 write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join("<url><loc>%s%s</loc></url>\n" % (SITE, u) for u in urls) + "</urlset>\n")
 write("/robots.txt", "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE)
