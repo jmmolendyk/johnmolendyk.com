@@ -740,7 +740,7 @@ work = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 page("/work/", "Selected Work | Workflow Architecture &amp; AI Transformation | John Molendyk", "Professional case studies demonstrating business process improvement, workflow architecture, applied AI research, digital transformation and enterprise technology implementation.", work, "/work/")
 
 # ---------------------------------------------------------------- approach
-approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
+approach = f"""<section class="hero ap-hero"><div class="wrap">
 <p class="eyebrow">My approach</p>
 <h1 style="text-wrap:balance">Implementing the right solutions in the right way</h1>
 <div class="prose">
@@ -748,7 +748,7 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band ap"><div class="wrap">
 <h2>Designing the workflow, not just the automation</h2>
 <div class="prose">
 <p>Start with the intended business outcome and examine how the work needs to change to achieve it. This establishes where AI can contribute, what other capabilities are needed and how they should work together.</p>
@@ -761,7 +761,7 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 </div>
 </div></section>
 
-<section><div class="wrap">
+<section class="ap"><div class="wrap">
 <h2>Designing around the strengths and limitations of people and AI</h2>
 <div class="prose">
 <p>Effective workflows account for what people and AI do well, where each has limitations and how they work together. Decisions about responsibilities, human judgment and intervention should reflect the nature of the work and the consequences of error.</p>
@@ -780,7 +780,7 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 </figure>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band ap"><div class="wrap">
 <h2>Matching governance to consequence</h2>
 <div class="prose">
 <p>The extent of governance should reflect how AI is used and the consequences of its failure. Integrating appropriate controls into workflow design and operation supports dependable performance without imposing unnecessary effort.</p>
@@ -793,7 +793,7 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 </figure>
 </div></section>
 
-<section><div class="wrap">
+<section class="ap"><div class="wrap">
 <h2>Connecting technical performance with business outcomes</h2>
 <div class="prose">
 <p>Technical performance matters in the context of what the organization is trying to achieve. Establishing measures at both levels gives us a basis for determining whether an AI-enabled workflow is delivering its intended value.</p>
@@ -807,7 +807,7 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band ap"><div class="wrap">
 <h2>Putting these principles into practice</h2>
 <div class="prose">
 <p>These principles inform my work in AI workflow design, implementation and evaluation.</p>
