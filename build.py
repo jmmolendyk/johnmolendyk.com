@@ -766,6 +766,18 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 <div class="prose">
 <p>Effective workflows account for what people and AI do well, where each has limitations and how they work together. Decisions about responsibilities, human judgment and intervention should reflect the nature of the work and the consequences of error.</p>
 </div>
+<figure class="lanes-fig">
+<div class="lanes lanes-3" role="group" aria-label="Illustrative workflow: software validates the request, AI drafts a recommendation and a person reviews and authorizes">
+<div class="lane-bg l1"></div><div class="lane-bg l2"></div><div class="lane-bg l3"></div>
+<div class="lane-label ll1">Human judgment &amp; accountability</div>
+<div class="lane-label ll2">AI capabilities &amp; assistance</div>
+<div class="lane-label ll3">Conventional software &amp; business rules</div>
+<div class="step s-sw" style="grid-row:3;grid-column:2"><span class="lane-tag">Software &amp; rules</span><b>1</b><p>Receives the request and applies business rules and validation.</p><span class="handoff">Hands off to AI</span></div>
+<div class="step s-ai" style="grid-row:2;grid-column:3"><span class="lane-tag">AI</span><b>2</b><p>Extracts information and drafts a recommendation.</p><span class="handoff">Hands off to a person</span></div>
+<div class="step s-hu" style="grid-row:1;grid-column:4"><span class="lane-tag">Human</span><b>3</b><p>Reviews, resolves ambiguity and authorizes consequential decisions.</p></div>
+</div>
+<figcaption>An illustrative example. Responsibilities vary with the purpose of the workflow and the consequences of error.</figcaption>
+</figure>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -773,12 +785,25 @@ approach = f"""<section class="hero" style="padding-bottom:24px"><div class="wra
 <div class="prose">
 <p>The extent of governance should reflect how AI is used and the consequences of its failure. Integrating appropriate controls into workflow design and operation supports dependable performance without imposing unnecessary effort.</p>
 </div>
+<figure class="gscale" role="img" aria-label="Governance effort increases with the consequence of failure, exposure to sensitive information and the autonomy of the AI system">
+<div class="gs-head"><span>Lighter governance</span><span class="gs-arrow" aria-hidden="true"></span><span>More rigorous governance</span></div>
+<div class="gs-row"><div class="gs-label">Consequence of failure</div><div class="gs-track" aria-hidden="true"></div><div class="gs-ends"><span>Minor, easily corrected</span><span>Significant, hard to reverse</span></div></div>
+<div class="gs-row"><div class="gs-label">Exposure to sensitive information</div><div class="gs-track" aria-hidden="true"></div><div class="gs-ends"><span>Public or non-sensitive</span><span>Sensitive or regulated</span></div></div>
+<div class="gs-row"><div class="gs-label">Autonomy</div><div class="gs-track" aria-hidden="true"></div><div class="gs-ends"><span>Assists a person</span><span>Acts independently</span></div></div>
+</figure>
 </div></section>
 
 <section><div class="wrap">
 <h2>Connecting technical performance with business outcomes</h2>
 <div class="prose">
 <p>Technical performance matters in the context of what the organization is trying to achieve. Establishing measures at both levels gives us a basis for determining whether an AI-enabled workflow is delivering its intended value.</p>
+</div>
+<div class="layers layers-sm" role="group" aria-label="A technical measure contributes to a workflow measure, which contributes to a business measure">
+<div class="layer lay1"><h3>Technical performance</h3><p class="lay-ex">Example</p><p class="lay-m">Accuracy</p></div>
+<div class="lay-arrow" aria-hidden="true">&rarr;</div>
+<div class="layer lay2"><h3>Workflow performance</h3><p class="lay-ex">Example</p><p class="lay-m">Exception rate</p></div>
+<div class="lay-arrow" aria-hidden="true">&rarr;</div>
+<div class="layer lay3"><h3>Business performance</h3><p class="lay-ex">Example</p><p class="lay-m">Cycle time</p></div>
 </div>
 </div></section>
 
