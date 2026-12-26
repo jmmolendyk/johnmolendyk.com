@@ -682,10 +682,10 @@ def capability_matrix():
             sel = (r, c) == CM_DEFAULT
             label = "%s, %s: %s. %s." % (cm_plain(disc), CM_STAGES[c], cm_plain(act), lvl)
             cells.append(
-                '<td><button type="button" class="cm-cell cm-%s" data-r="%d" data-c="%d" data-disc="%s" data-stage="%s" '
-                'data-act="%s" data-desc="%s" data-level="%s" data-n="%d" aria-pressed="%s" tabindex="%s" aria-label="%s">'
+                '<td><button type="button" class="cm-cell cm-%s" data-r="%d" data-c="%d" data-path="%s" '
+                'data-act="%s" data-desc="%s" data-level="%s" data-mk="pips-%d" aria-pressed="%s" tabindex="%s" aria-label="%s">'
                 '<span class="cm-act">%s</span>%s</button></td>' % (
-                    cls, r, c, disc, CM_STAGES[c], act, desc, lvl, n,
+                    cls, r, c, "%s / %s" % (disc, CM_STAGES[c]), act, desc, lvl, n,
                     "true" if sel else "false", "0" if sel else "-1", label.replace("&", "&amp;"), act, cm_pips(n)))
         rows.append('<tr><th scope="row">%s</th>%s</tr>' % (disc, "".join(cells)))
     dr, dc = CM_DEFAULT
@@ -811,14 +811,124 @@ page(
     },
 )
 
+
+# ---------------------------------------------------------------- evidence matrix (work)
+EV_COLS = [("Meta", "ai-voice-privacy-research"), ("Wells Fargo", "wealth-migration-continuity"),
+           ("Alliance Healthcare", "healthcare-feedback-platform"), ("Union Bank", "mortgage-document-governance")]
+assert [slug for _, slug in EV_COLS] == [c["slug"] for c in CASES], "evidence columns must match case routes and order"
+EV_LEVELS = {"p": ("primary", "Primary contribution", "full"),
+             "s": ("supporting", "Supporting contribution", "half"),
+             "r": ("context", "Related experience", "ring")}
+EV_ROWS = [
+    ("Business Process &amp; Workflow Design", "sppp", [
+        ("Workflow effectiveness", "Investigated task completion, interaction sequences and the effect of switching between voice and conventional input."),
+        ("Operational continuity", "Analyzed existing banking processes and designed an alternative workflow to maintain access to account information during migration."),
+        ("Business process transformation", "Redesigned the customer feedback process, replacing fragmented manual activities with an integrated digital workflow."),
+        ("Process &amp; information redesign", "Reorganized mortgage document management around business requirements, document applicability and controlled distribution."),
+    ]),
+    ("Human-Centered Design &amp; Research", "pppp", [
+        ("Human-AI interaction", "Researched voice and assistant interactions, privacy expectations, user behavior and barriers to adoption."),
+        ("Human-centered operational design", "Investigated banker needs and evaluated usability in a time-sensitive operating environment."),
+        ("Customer &amp; employee experience", "Used research and design to improve customer feedback collection and the staff experience of managing requests."),
+        ("Research &amp; usability", "Translated stakeholder needs into an information architecture and evaluated the usability of the resulting application."),
+    ]),
+    ("Technology Implementation &amp; Transformation", "sppp", [
+        ("AI implementation &amp; adoption", "Developed research roadmaps and findings that informed product priorities and implementation decisions."),
+        ("Implementation &amp; operational readiness", "Supported solution delivery, operational preparation and continuity during a major systems migration."),
+        ("Digital transformation", "Supported phased implementation of a digital feedback platform, connecting customer input with operational response processes."),
+        ("Solution delivery &amp; ownership", "Delivered a working document management solution and transferred operational ownership to internal teams."),
+    ]),
+    ("Governance &amp; Operational Assurance", "spsp", [
+        ("Privacy &amp; responsible adoption", "Investigated privacy disclosures, trust and user expectations in AI-enabled interactions."),
+        ("Operational risk &amp; assurance", "Incorporated business rules, transaction safeguards and usability considerations into a continuity solution."),
+        ("Controlled information flows", "Addressed information distribution, process accountability and response requirements within the feedback workflow."),
+        ("Governance by design", "Implemented document versioning, access controls, applicability rules and clear operational ownership."),
+    ]),
+    ("Solution Architecture &amp; Applied Development", "rssp", [
+        ("AI capability definition", "Research informed functional requirements and the design of AI-enabled voice and assistant capabilities."),
+        ("Functional solution architecture", "Contributed to the design of an integrated solution supporting access to account information and operational continuity."),
+        ("Platform design &amp; integration", "Defined functional requirements and integration needs for a digital customer feedback platform."),
+        ("Applied software development", "Designed and built a functional solution using SharePoint and InfoPath, incorporating business logic, information architecture and controls."),
+    ]),
+]
+EV_DEFAULT = (0, 2)   # Alliance Healthcare / Business Process & Workflow Design
+
+def ev_sym(kind):
+    return '<span class="cm-sym %s" aria-hidden="true"></span>' % kind
+
+def evidence_matrix():
+    head = "".join('<th scope="col"><span>%s</span></th>' % name for name, _ in EV_COLS)
+    rows = []
+    for r, (disc, emph, items) in enumerate(EV_ROWS):
+        cells = []
+        for c, (head_t, desc) in enumerate(items):
+            cls, lvl, sym = EV_LEVELS[emph[c]]
+            name, slug = EV_COLS[c]
+            sel = (r, c) == EV_DEFAULT
+            label = "%s, %s: %s. %s." % (name, cm_plain(disc), cm_plain(head_t), lvl)
+            cells.append(
+                '<td><button type="button" class="cm-cell cm-%s" data-r="%d" data-c="%d" data-path="%s / %s" data-act="%s" data-desc="%s" '
+                'data-level="%s" data-mk="sym-%s" data-href="/work/%s/" data-cta="Read the %s case study" aria-pressed="%s" tabindex="%s" aria-label="%s">'
+                '<span class="cm-act">%s</span>%s</button></td>' % (
+                    cls, r, c, name, disc, head_t, desc, lvl, sym, slug, name,
+                    "true" if sel else "false", "0" if sel else "-1", label.replace("&", "&amp;"), head_t, ev_sym(sym)))
+        rows.append('<tr><th scope="row">%s</th>%s</tr>' % (disc, "".join(cells)))
+    legend = "".join('<li><span class="cm-key cm-%s">%s</span>%s</li>' % (cls, ev_sym(sym), lvl.replace(" contribution", ""))
+                     for cls, lvl, sym in (EV_LEVELS["p"], EV_LEVELS["s"], EV_LEVELS["r"]))
+    dr, dc = EV_DEFAULT
+    d_disc, _, d_items = EV_ROWS[dr]
+    d_head, d_desc = d_items[dc]
+    d_cls, d_lvl, d_sym = EV_LEVELS[EV_ROWS[dr][1][dc]]
+    d_name, d_slug = EV_COLS[dc]
+
+    acc = []
+    for r, (disc, emph, items) in enumerate(EV_ROWS):
+        on = r == 0
+        li = []
+        for c, (head_t, desc) in enumerate(items):
+            cls, lvl, sym = EV_LEVELS[emph[c]]
+            name, slug = EV_COLS[c]
+            li.append('<li class="cm-item cm-%s"><p class="cm-item-disc">%s</p><h4>%s</h4><p class="cm-item-level">%s<span>%s</span></p>'
+                      '<p>%s</p><p class="cm-item-link"><a href="/work/%s/">Read the %s case study&nbsp;<span aria-hidden="true">&rarr;</span></a></p></li>'
+                      % (cls, name, head_t, ev_sym(sym), lvl, desc, slug, name))
+        acc.append('<div class="cm-acc-item"><h3><button type="button" class="cm-acc-btn" id="ev-h-%d" aria-expanded="%s" aria-controls="ev-r-%d">'
+                   '<span>%s</span><span class="cm-acc-ico" aria-hidden="true"></span></button></h3>'
+                   '<div id="ev-r-%d" role="region" aria-labelledby="ev-h-%d"%s><ul class="cm-list">%s</ul></div></div>'
+                   % (r, "true" if on else "false", r, disc, r, r, "" if on else " hidden", "".join(li)))
+
+    return f"""<div class="cm cm-evidence" id="ev">
+<ul class="cm-legend" aria-label="Contribution levels">{legend}</ul>
+<p class="cm-note">Contribution levels describe the nature of my involvement in each project, rather than proficiency or seniority.</p>
+<div class="cm-desktop">
+<table class="cm-table"><caption class="sr-only">Professional disciplines by case study. Select a cell to read the supporting evidence; arrow keys move between cells.</caption>
+<thead><tr><td class="cm-corner"></td>{head}</tr></thead>
+<tbody>{"".join(rows)}</tbody></table>
+<div class="cm-detail cm-{d_cls}" aria-live="polite" aria-atomic="true">
+<p class="cm-detail-path">{d_name} / {d_disc}</p>
+<h3>{d_head}</h3>
+<p class="cm-detail-desc">{d_desc}</p>
+<p class="cm-detail-level">{ev_sym(d_sym)}<span>{d_lvl}</span></p>
+<p class="cm-detail-link"><a href="/work/{d_slug}/">Read the {d_name} case study&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
+</div>
+</div>
+<div class="cm-mobile"><div class="cm-acc">{"".join(acc)}</div></div>
+</div>
+<script src="/assets/capability-matrix.js" defer></script>"""
+
+ev_html = evidence_matrix()
+
 # ---------------------------------------------------------------- work
 work = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">
 <p class="eyebrow">Selected Work</p>
 <h1 style="text-wrap:balance">Transforming business processes through research, design and technology</h1>
-<p class="lede">Selected projects from across financial services, healthcare and technology demonstrate my approach to understanding complex business challenges, redesigning workflows and implementing effective technology solutions.</p>
-<p class="lede" style="margin-top:14px">These projects reflect the professional disciplines that inform my current work in AI transformation and workflow architecture: research, process improvement, human-centered design, systems implementation and operational risk management.</p>
 </div></section>
-<section style="padding-top:24px"><div class="wrap">
+<section class="band cm-section"><div class="wrap">
+<p class="eyebrow">Professional Experience</p>
+<h2>Established disciplines. Demonstrated experience.</h2>
+<p class="lede">Selected projects across financial services, healthcare and technology demonstrate how my professional disciplines come together in practice.</p>
+{ev_html}
+</div></section>
+<section><div class="wrap">
 <div class="grid two">{"".join(work_card(c) for c in CASES)}</div>
 <p class="note" style="margin-top:28px">These projects represent work performed during previous employment and consulting engagements at the organizations identified, not client engagements delivered through Flowhaus.ai.</p>
 </div></section>

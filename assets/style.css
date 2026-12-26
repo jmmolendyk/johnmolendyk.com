@@ -749,3 +749,32 @@ textarea { min-height: 150px; resize: vertical; }
   .cm-close span:last-child { display: inline-block; }
 }
 @media (max-width: 340px) { .cm-tabs { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---- Work: evidence matrix (shares the .cm component with the home matrix) ---- */
+.cm-sym { display: inline-block; flex: none; width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; box-sizing: border-box; }
+.cm-sym.full { background: currentColor; }
+.cm-sym.half { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.cm-cell .cm-sym { margin-top: auto; }
+.cm-detail-level .cm-sym, .cm-item-level .cm-sym { color: var(--blue); }
+.cm-item .cm-item-level .cm-sym { color: inherit; }
+.cm-detail-link { margin: 16px 0 0; font-weight: 600; }
+.cm-detail-link a, .cm-item-link a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.cm-detail-link a:hover { color: var(--blue-dark); }
+.cm-evidence .cm-detail { min-height: 200px; }
+.cm-evidence .cm-table .cm-corner { width: 228px; }
+
+@media (max-width: 900px) {
+  .cm-acc { display: grid; gap: 10px; margin-top: 22px; }
+  .cm-acc-item h3 { margin: 0; font-size: inherit; }
+  .cm-acc-btn { appearance: none; -webkit-appearance: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 16px 18px; border: 0; border-radius: var(--radius); background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font: inherit; font-size: 16px; font-weight: 600; line-height: 1.3; text-align: left; cursor: pointer; }
+  .cm-acc-btn[aria-expanded="true"] { box-shadow: inset 0 0 0 3px var(--amber), 0 0 0 2px var(--ink); }
+  .cm-acc-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .cm-acc-ico { flex: none; width: 10px; height: 10px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-top: -4px; }
+  .cm-acc-btn[aria-expanded="true"] .cm-acc-ico { transform: rotate(-135deg); margin-top: 4px; }
+  .cm-acc-item .cm-list { margin-top: 12px; margin-bottom: 8px; }
+  .cm-item h4 { margin: 0 0 2px; font-size: 19px; color: inherit; }
+  .cm-item .cm-item-link { margin-top: 12px; font-size: 15px; font-weight: 600; }
+  .cm-item .cm-item-link a { color: inherit; }
+}
+/* the detail panel always stays white; level colour classes apply to cells and list items only */
+.cm-detail, .cm-detail.cm-primary, .cm-detail.cm-supporting, .cm-detail.cm-context { background: #fff; color: var(--ink); box-shadow: none; }
