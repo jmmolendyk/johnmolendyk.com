@@ -624,10 +624,122 @@ if INSIGHT_ARTICLES:
         '<li><a href="%s">%s</a><span>%s</span></li>' % (u, t, d) for t, u, d in INSIGHT_ARTICLES) + "</ul>"
 insight_cta = '<div class="actions" style="margin-top:28px"><a class="btn" href="%s">Explore Insights</a></div>' % INSIGHTS_URL if INSIGHTS_URL else ""
 
+
+# ---------------------------------------------------------------- capability matrix (home)
+CM_STAGES = ["Discover", "Design", "Implement", "Improve"]
+CM_LEVELS = {"p": ("primary", "Primary contribution", 3),
+             "s": ("supporting", "Supporting contribution", 2),
+             "c": ("context", "Context-dependent contribution", 1)}
+# (discipline, emphasis per stage, [(activity, explanation) per stage])
+CM_ROWS = [
+    ("Business Process &amp; Workflow Design", "ppsp", [
+        ("Current-state analysis", "Map how work is performed today, where it slows down and where errors, rework and handoffs occur."),
+        ("Process re-engineering", "Redesign workflows to remove unnecessary steps and clarify roles, decisions and handoffs."),
+        ("Operational integration", "Embed redesigned processes in daily operations, including roles, procedures and supporting tools."),
+        ("Continuous improvement", "Monitor how processes perform and refine how work is done as needs and conditions change."),
+    ]),
+    ("Human-Centered Design &amp; Research", "ppsp", [
+        ("Research &amp; discovery", "Learn how people work, what they need and where current tools and processes fall short."),
+        ("Human-AI interaction", "Design how people review, question and act on AI outputs, with clear points for human judgment."),
+        ("Adoption &amp; usability", "Test solutions with the people who will use them and address usability barriers during rollout."),
+        ("Behavioral evaluation", "Observe how people actually use a solution and use those findings to guide refinements."),
+    ]),
+    ("Technology Implementation &amp; Transformation", "sspp", [
+        ("Opportunity assessment", "Evaluate where technology, including AI, could address a business problem and whether it is worth pursuing."),
+        ("Solution shaping", "Translate business needs into functional solution requirements."),
+        ("Technology delivery", "Coordinate teams, vendors and priorities to deliver solutions that meet agreed requirements."),
+        ("Value realization", "Assess whether a solution delivers its intended business results and adjust where it does not."),
+    ]),
+    ("Governance &amp; Operational Assurance", "sppp", [
+        ("Risk assessment", "Identify how a solution could fail or cause harm, and how serious the consequences could be."),
+        ("Control design", "Define oversight, accountability and controls proportionate to how the technology is used and the consequences of failure."),
+        ("Operational readiness", "Confirm that ownership, procedures and monitoring are in place before a solution goes live."),
+        ("Continuous evaluation", "Review performance, incidents and changes over time to keep controls effective."),
+    ]),
+    ("Solution Architecture &amp; Applied Development", "cpps", [
+        ("Technical feasibility", "Determine whether a proposed solution can be built with the available data, systems and constraints."),
+        ("Solution architecture", "Define how components, data and integrations fit together to meet the requirements."),
+        ("Development &amp; integration", "Build and connect working solutions, including prototypes, workflows and AI-based applications."),
+        ("Testing &amp; refinement", "Test performance and reliability, then refine the solution based on the results."),
+    ]),
+]
+CM_DEFAULT = (2, 1)   # Technology Implementation & Transformation / Design
+
+def cm_pips(n):
+    return '<span class="cm-pips" aria-hidden="true">' + "".join(
+        '<i class="%s"></i>' % ("on" if i < n else "") for i in range(3)) + "</span>"
+
+def cm_plain(t):
+    return t.replace("&amp;", "&")
+
+def capability_matrix():
+    head = "".join('<th scope="col"><span>%s</span></th>' % st for st in CM_STAGES)
+    rows = []
+    for r, (disc, emph, acts) in enumerate(CM_ROWS):
+        cells = []
+        for c, (act, desc) in enumerate(acts):
+            cls, lvl, n = CM_LEVELS[emph[c]]
+            sel = (r, c) == CM_DEFAULT
+            label = "%s, %s: %s. %s." % (cm_plain(disc), CM_STAGES[c], cm_plain(act), lvl)
+            cells.append(
+                '<td><button type="button" class="cm-cell cm-%s" data-r="%d" data-c="%d" data-disc="%s" data-stage="%s" '
+                'data-act="%s" data-desc="%s" data-level="%s" data-n="%d" aria-pressed="%s" tabindex="%s" aria-label="%s">'
+                '<span class="cm-act">%s</span>%s</button></td>' % (
+                    cls, r, c, disc, CM_STAGES[c], act, desc, lvl, n,
+                    "true" if sel else "false", "0" if sel else "-1", label.replace("&", "&amp;"), act, cm_pips(n)))
+        rows.append('<tr><th scope="row">%s</th>%s</tr>' % (disc, "".join(cells)))
+    dr, dc = CM_DEFAULT
+    d_disc, _, d_acts = CM_ROWS[dr]
+    d_act, d_desc = d_acts[dc]
+    d_cls, d_lvl, d_n = CM_LEVELS[CM_ROWS[dr][1][dc]]
+
+    legend = "".join(
+        '<li><span class="cm-key cm-%s">%s</span>%s</li>' % (cls, cm_pips(n), lvl.replace(" contribution", ""))
+        for cls, lvl, n in (CM_LEVELS["p"], CM_LEVELS["s"], CM_LEVELS["c"]))
+
+    # mobile: stage tabs, five disciplines per stage listed vertically
+    tabs, panels = [], []
+    for c, st in enumerate(CM_STAGES):
+        on = c == 0
+        tabs.append('<button type="button" role="tab" class="cm-tab" id="cm-tab-%d" aria-controls="cm-panel-%d" aria-selected="%s" tabindex="%s">%s</button>'
+                    % (c, c, "true" if on else "false", "0" if on else "-1", st))
+        items = []
+        for disc, emph, acts in CM_ROWS:
+            cls, lvl, n = CM_LEVELS[emph[c]]
+            act, desc = acts[c]
+            items.append('<li class="cm-item cm-%s"><p class="cm-item-disc">%s</p><h3>%s</h3>'
+                         '<p class="cm-item-level">%s<span>%s</span></p><p>%s</p></li>' % (cls, disc, act, cm_pips(n), lvl, desc))
+        panels.append('<div role="tabpanel" class="cm-panel" id="cm-panel-%d" aria-labelledby="cm-tab-%d"%s><ul class="cm-list">%s</ul></div>'
+                      % (c, c, "" if on else " hidden", "".join(items)))
+
+    return f"""<div class="cm" id="cm">
+<ul class="cm-legend" aria-label="Contribution levels">{legend}</ul>
+<p class="cm-note">Typical contribution emphasis, not proficiency ratings.</p>
+<div class="cm-desktop">
+<table class="cm-table"><caption class="sr-only">Professional disciplines by implementation stage. Select a cell to read about that activity; arrow keys move between cells.</caption>
+<thead><tr><td class="cm-corner"></td>{head}</tr></thead>
+<tbody>{"".join(rows)}</tbody></table>
+<div class="cm-detail cm-{d_cls}" id="cm-detail" aria-live="polite" aria-atomic="true">
+<p class="cm-detail-path">{d_disc} / {CM_STAGES[dc]}</p>
+<h3>{d_act}</h3>
+<p class="cm-detail-desc">{d_desc}</p>
+<p class="cm-detail-level">{cm_pips(d_n)}<span>{d_lvl}</span></p>
+</div>
+</div>
+<div class="cm-mobile">
+<div class="cm-tabs" role="tablist" aria-label="Implementation stage">{"".join(tabs)}</div>
+{"".join(panels)}
+</div>
+</div>
+<p class="cm-close"><span>Effective work.</span> <span>Dependable systems.</span> <span>Measurable business value.</span></p>
+<script src="/assets/capability-matrix.js" defer></script>"""
+
+cm_html = capability_matrix()
+
 home = f"""<section class="hero"><div class="wrap">
 <p class="eyebrow">Research &middot; Process &middot; Technology &middot; Delivery</p>
 <h1 style="text-wrap:balance">AI Implementation &amp; Process Improvement</h1>
-<p class="lede">I help organizations improve how work is done and determine where and how AI can contribute to those improvements.</p>
+<p class="lede">I help organizations improve how work gets done through process redesign, AI implementation and human-centered solution design. My experience spans business operations, research, technology delivery, applied development and governance.</p>
 <p class="lede" style="margin-top:14px">More than 20 years of experience across financial services, healthcare and technology.</p>
 <div class="actions"><a class="btn" href="/work/">Explore my work</a><a class="btn ghost" href="/approach/">My approach</a></div>
 </div></section>
@@ -643,36 +755,17 @@ home = f"""<section class="hero"><div class="wrap">
 </ul>
 </div></section>
 
-<section class="band"><div class="wrap">
-<p class="eyebrow">What I do</p>
-<h2>From understanding problems to implementing solutions</h2>
-<div class="grid three home-disc">
-<div class="card cyc-card"><h3>Research &amp; Analysis</h3><p>Investigate how people work, what they need and how they interact with technology. Use qualitative and quantitative findings to inform decisions.</p></div>
-<div class="card cyc-card"><h3>Process &amp; Workflow Design</h3><p>Examine how work moves through an organization, identify problems and design more effective ways of working.</p></div>
-<div class="card cyc-card"><h3>AI &amp; Technology Implementation</h3><p>Evaluate solutions, address implementation requirements and establish whether technology delivers its intended results.</p></div>
-</div>
-<div class="mbase home-gov"><div class="mpanel" aria-hidden="true"><svg viewBox="0 0 340 150" role="presentation">
-<defs>
-<linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f9fd"/><stop offset="1" stop-color="#c7d4e7"/></linearGradient>
-<linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd988"/><stop offset="1" stop-color="#f0a014"/></linearGradient>
-<filter id="gb" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
-</defs>
-<ellipse cx="170" cy="130" rx="150" ry="8" fill="#17355f" opacity=".22" filter="url(#gb)"/>
-<g stroke="#17355f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
-<rect x="16" y="36" width="78" height="76" rx="8" fill="url(#gv)"/><rect x="106" y="36" width="78" height="76" rx="8" fill="url(#gv)"/><rect x="196" y="36" width="78" height="76" rx="8" fill="url(#gv)"/>
-<rect x="8" y="62" width="290" height="24" rx="7" fill="url(#ga)"/>
-<path d="M304 44 L329 54 V76 C329 92 318 101 304 107 C290 101 279 92 279 76 V54 Z" fill="url(#gv)"/>
-<path d="M293 75 L301 83 L317 64" fill="none" stroke="#f2a516" stroke-width="5.5"/>
-</g>
-<g stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".85"><path d="M26 46 H70 M116 46 H160 M206 46 H250 M26 102 H60 M116 102 H150 M206 102 H240" /></g>
-</svg></div><div><h3>Risk Management &amp; AI Governance</h3><p>Integrate risk assessment, accountability and operational controls throughout implementation, proportionate to how the technology is used and the consequences of its failure.</p></div></div>
-<div class="actions" style="margin-top:28px"><a class="btn" href="/approach/">Explore my approach</a></div>
+<section class="band cm-section"><div class="wrap">
+<p class="eyebrow">Professional Capabilities</p>
+<h2>From business opportunity to operational value</h2>
+<p class="lede">Five complementary disciplines inform how I assess opportunities, design solutions, implement technology and evaluate performance.</p>
+{cm_html}
 </div></section>
 
 <section><div class="wrap">
-<h2>Working across disciplines</h2>
+<h2>Working across professional disciplines</h2>
 <div class="prose">
-<p>Business and technical teams often approach the same problem from different perspectives. Much of my work has involved establishing a shared understanding of those problems and resolving differences before they affect implementation.</p>
+<p>Effective implementation requires collaboration across business operations, product, design, engineering, data science and governance. I work across these disciplines to translate business needs into practical solutions and evaluate their effectiveness.</p>
 </div>
 <div class="glue">
 <ul class="glue-row glue-four"><li>Leadership</li><li>Product</li><li>Engineering</li><li>Data Science</li></ul>
