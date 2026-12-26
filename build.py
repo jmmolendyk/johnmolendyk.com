@@ -827,15 +827,15 @@ EV_ROWS = [
         ("Process &amp; information redesign", "Reorganized mortgage document management around business requirements, document applicability and controlled distribution."),
     ]),
     ("Human-Centered Design &amp; Research", "pppp", [
-        ("Human-AI interaction", "Researched voice and assistant interactions, privacy expectations, user behavior and barriers to adoption."),
+        ("Human-AI interaction", "Researched voice interactions, privacy expectations, user behavior and barriers to adoption."),
         ("Human-centered operational design", "Investigated banker needs and evaluated usability in a time-sensitive operating environment."),
         ("Customer &amp; employee experience", "Used research and design to improve customer feedback collection and the staff experience of managing requests."),
         ("Research &amp; usability", "Translated stakeholder needs into an information architecture and evaluated the usability of the resulting application."),
     ]),
     ("Technology Implementation &amp; Transformation", "sppp", [
         ("AI implementation &amp; adoption", "Developed research roadmaps and findings that informed product priorities and implementation decisions."),
-        ("Implementation &amp; operational readiness", "Supported solution delivery, operational preparation and continuity during a major systems migration."),
-        ("Digital transformation", "Supported phased implementation of a digital feedback platform, connecting customer input with operational response processes."),
+        ("Implementation &amp; operational readiness", "Led solution delivery and operational preparation to maintain continuity during a major systems migration."),
+        ("Digital transformation", "Led phased implementation of a digital feedback platform, connecting customer input with operational response processes."),
         ("Solution delivery &amp; ownership", "Delivered a working document management solution and transferred operational ownership to internal teams."),
     ]),
     ("Governance &amp; Operational Assurance", "spsp", [
@@ -845,10 +845,10 @@ EV_ROWS = [
         ("Governance by design", "Implemented document versioning, access controls, applicability rules and clear operational ownership."),
     ]),
     ("Solution Architecture &amp; Applied Development", "rssp", [
-        ("AI capability definition", "Research informed functional requirements and the design of AI-enabled voice and assistant capabilities."),
-        ("Functional solution architecture", "Contributed to the design of an integrated solution supporting access to account information and operational continuity."),
+        ("AI capability definition", "Research informed implementation decisions for AI-enabled voice capabilities."),
+        ("Functional solution architecture", "Designed and developed an application supporting access to account information and operational continuity."),
         ("Platform design &amp; integration", "Defined functional requirements and integration needs for a digital customer feedback platform."),
-        ("Applied software development", "Designed and built a functional solution using SharePoint and InfoPath, incorporating business logic, information architecture and controls."),
+        ("Applied solution development", "Designed and built a functional solution using SharePoint and InfoPath, incorporating business logic, information architecture and controls."),
     ]),
 ]
 EV_DEFAULT = (0, 2)   # Alliance Healthcare / Business Process & Workflow Design
